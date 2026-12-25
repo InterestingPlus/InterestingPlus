@@ -1,7 +1,7 @@
 {
   "name": "INTERESTING Plus",
   "legalName": "INTERESTING Plus Software Studio",
-  "tagline": "Web Apps, Mobile Apps, Desktop Software, AI & Automation — Built for Growing Businesses",
+  "tagline": "Building Things That Are Actually Interesting.",
   "heroHeadline": "Custom software built for real business workflows.",
   "heroSubheadline": "Web apps, Android & iOS apps, Windows desktop tools, browser extensions, and practical AI integrations — engineered without bloated templates at transparent milestone pricing.",
   "positioning": "Modern, custom-engineered digital products with clear onboarding, visual proof of real client work, and affordable milestone-based pricing.",
@@ -35,8 +35,8 @@
   ],
   "seoDefaults": {
     "titleSuffix": " | INTERESTING Plus",
-    "defaultTitle": "INTERESTING Plus — Custom Web, Mobile, Desktop & AI Software",
-    "defaultDescription": "INTERESTING Plus builds custom web apps, mobile apps, Windows desktop software, browser automation, and AI integrations at transparent startup-friendly pricing.",
+    "defaultTitle": "INTERESTING Plus — Building Things That Are Actually Interesting.",
+    "defaultDescription": "Building Things That Are Actually Interesting. Custom web apps, mobile apps, Windows desktop software, browser automation, and AI integrations at transparent startup-friendly pricing.",
     "ogImage": "/assets/aistudio/logo_056ef402.jpg"
   },
   "features": {

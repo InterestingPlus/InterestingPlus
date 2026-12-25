@@ -45,7 +45,7 @@ export function HomePage() {
             transition={{ duration: 0.55, ease: [0.16, 1, 0.3, 1] }}
           >
             <p className="text-sm sm:text-base font-medium text-[#0D0E11] mb-4">
-              Build. Automate. Scale.
+              {company.tagline}
             </p>
 
             <h1 className="font-display text-[2.65rem] sm:text-6xl lg:text-[4.75rem] font-extrabold tracking-[-0.04em] leading-[1.08] text-[#0D0E11]">

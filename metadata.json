@@ -2,5 +2,5 @@
   "name": "INTERESTING Plus",
   "description": "Custom web apps, mobile apps, Windows desktop software, browser extensions, and practical AI integrations built for growing businesses.",
   "requestFramePermissions": [],
-  "majorCapabilities": []
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }

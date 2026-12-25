@@ -55,6 +55,7 @@ export function SEOHead({ title, description, pathname, schema }: SEOHeadProps) 
       '@context': 'https://schema.org',
       '@type': 'Organization',
       name: company.name,
+      slogan: company.tagline,
       url: company.website,
       email: company.contact.email,
       telephone: company.contact.phoneRaw,
