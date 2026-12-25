@@ -1,0 +1,30 @@
+[
+  {
+    "id": "jatin-poriya",
+    "name": "Jatin Poriya",
+    "role": "Founder & CTO",
+    "department": "Leadership & Engineering",
+    "bio": "Full-stack architect specializing in scalable web applications, React Native mobile apps, Windows desktop software, workflow automation, and practical AI integrations.",
+    "avatar": "",
+    "initials": "JP",
+    "portfolioUrl": "https://jatinporiya.netlify.app",
+    "email": "jatin@interestingplus.qzz.io",
+    "phone": "+91 72018 40095",
+    "location": "Rajula, Gujarat",
+    "skills": [
+      "React.js",
+      "Node.js",
+      "React Native",
+      "Desktop Apps",
+      "MongoDB",
+      "Automation",
+      "AI Integrations"
+    ],
+    "experienceHighlights": [
+      "Architected a 4-platform GovTech ecosystem running on one shared Node.js and MongoDB core",
+      "Built hybrid cloud storage pipelines combining MongoDB with Google Sheets and Drive to cut recurring server costs",
+      "Creator of in-house products PlusFolio and Mr. Darji"
+    ],
+    "isFounder": true
+  }
+]

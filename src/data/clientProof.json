@@ -1,0 +1,103 @@
+[
+  {
+    "slug": "af-infosys-govtech-ecosystem",
+    "title": "Unified 4-Platform GovTech Ecosystem for Municipal Tax Operations",
+    "client": "A.F. Infosys",
+    "contactPerson": "Mr. Sahid Kalva",
+    "location": "Gujarat, India",
+    "sector": "GovTech & Field Operations",
+    "featured": true,
+    "serviceSlugs": [
+      "custom-web-applications",
+      "mobile-app-development",
+      "browser-extensions-automation",
+      "backend-api-cloud-engineering",
+      "business-websites-portfolios"
+    ],
+    "timelineBadge": "Phase 1 MVP in 6 Weeks",
+    "partnershipBadge": "Expanded to 4-Platform Ecosystem · 18 Months Ongoing",
+    "summary": "Replaced fragmented spreadsheets, manual re-typing, and slow paper tax calculations with one unified Node.js + MongoDB ecosystem powering an admin CRM, React Native field survey app, Chrome auto data-entry extension, and bulk print-ready billing website.",
+    "problem": "Field teams collected village property details on paper and photos, office staff manually calculated 5-head municipal taxes in separate sheets, and clerks had to re-type every single record into government portals — causing delays, payroll tracking headaches, and human typos.",
+    "solution": "We architected a single shared backend paired with hybrid Google Sheets and Google Drive storage to keep cloud costs low. Four specialized interfaces talk to that one API so every survey photo, valuation update, payroll entry, and printed tax bill stays automatically synchronized.",
+    "platforms": [
+      {
+        "title": "Admin CRM & Akarni Tax Valuation Web App",
+        "type": "Web Application",
+        "description": "Manages Sarpanch/TCM leads, tracks village-by-village survey status, calculates surveyor payroll automatically, and runs the 5-head municipal property tax calculator."
+      },
+      {
+        "title": "Field Survey Android App",
+        "type": "React Native Mobile App",
+        "description": "Dedicated Android interface for property surveys with structured categories, instant photo capture, and live report editing synced straight from the field."
+      },
+      {
+        "title": "Gram Suvidha Auto Data-Entry Extension",
+        "type": "Chrome Browser Extension",
+        "description": "Automates bulk data entry into the Gram Suvidha portal by pulling verified records directly from the central backend, eliminating manual re-typing."
+      },
+      {
+        "title": "Property Tax Biller & Print Website",
+        "type": "Web Print Portal",
+        "description": "Generates clean, print-ready village tax bills aligned for fast bulk printing and on-ground distribution."
+      }
+    ],
+    "architectureFlow": [
+      {
+        "step": "01",
+        "label": "Field Survey App",
+        "sublabel": "React Native Android",
+        "detail": "Surveyors capture property categories, owner details, and photos on-site from any village, even across uneven mobile networks."
+      },
+      {
+        "step": "02",
+        "label": "Unified Node.js API",
+        "sublabel": "Single Shared Server",
+        "detail": "Validates every incoming entry, enforces role-based permissions, and runs the 5-head municipal tax valuation rules in one place."
+      },
+      {
+        "step": "03",
+        "label": "Hybrid Cloud Storage",
+        "sublabel": "MongoDB + Sheets + Drive",
+        "detail": "Operational records live in MongoDB while photos organize into Google Drive and structured backups mirror to Google Sheets to minimize server cost."
+      },
+      {
+        "step": "04",
+        "label": "Admin CRM & Payroll",
+        "sublabel": "React Web Dashboard",
+        "detail": "Managers track Sarpanch/TCM leads, inspect village completion counts, edit records, and generate automated surveyor payroll reports."
+      },
+      {
+        "step": "05",
+        "label": "Extension & Tax Biller",
+        "sublabel": "Auto-Entry + Bulk Print",
+        "detail": "Verified records flow automatically into the Gram Suvidha portal via Chrome extension and render as print-ready village tax bills."
+      }
+    ],
+    "techStack": [
+      "React.js",
+      "React Native",
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "Chrome Extension (MV3)",
+      "Google Sheets API",
+      "Google Drive API"
+    ],
+    "outcomes": [
+      { "metric": "4", "label": "Connected platforms", "context": "Running on 1 unified backend" },
+      { "metric": "6 wks", "label": "Initial MVP launch", "context": "Shipped with weekly demos" },
+      { "metric": "18 mos", "label": "Ongoing partnership", "context": "Continuous feature scaling" },
+      { "metric": "5-head", "label": "Automated tax logic", "context": "Consistent valuation across villages" }
+    ],
+    "mockupVariant": "ecosystem",
+    "coverImage": "",
+    "review": {
+      "author": "Mr. Sahid Kalva",
+      "role": "Director",
+      "company": "A.F. Infosys",
+      "rating": 5,
+      "isPlaceholder": true,
+      "quote": "Testimonial placeholder ready for Mr. Sahid Kalva's verified quote highlighting the 6-week Phase 1 launch, 4-platform unification, and ongoing 18-month engineering support."
+    }
+  }
+]

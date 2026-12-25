@@ -1,0 +1,130 @@
+[
+  {
+    "id": "akarni-crm-dashboard-sample",
+    "slug": "akarni-crm-dashboard-sample",
+    "title": "Akarni Tax & Village Operations CRM",
+    "serviceSlug": "custom-web-applications",
+    "relatedServiceSlugs": ["custom-web-applications", "backend-api-cloud-engineering"],
+    "category": "Web Application UI",
+    "mockupVariant": "dashboard",
+    "previewImage": "",
+    "summary": "Admin control center combining lead tracking, village survey progress, automated surveyor payroll, and 5-head municipal tax valuation.",
+    "highlights": [
+      "Village-wise status matrix and lead pipeline",
+      "Auto-calculated 5-head property tax formulas",
+      "One-click surveyor payroll summary"
+    ]
+  },
+  {
+    "id": "field-survey-mobile-sample",
+    "slug": "field-survey-mobile-sample",
+    "title": "Field Survey Android App Interface",
+    "serviceSlug": "mobile-app-development",
+    "relatedServiceSlugs": ["mobile-app-development"],
+    "category": "Mobile App UI",
+    "mockupVariant": "mobile",
+    "previewImage": "",
+    "summary": "Fast mobile data-collection form built for village surveyors with property categories, photo capture, and instant edit sync.",
+    "highlights": [
+      "Step-by-step property survey entry screens",
+      "Compressed photo capture linked to Google Drive",
+      "Live status edit for field verification teams"
+    ]
+  },
+  {
+    "id": "portal-autofill-extension-sample",
+    "slug": "portal-autofill-extension-sample",
+    "title": "Gram Suvidha Auto Data-Entry Extension",
+    "serviceSlug": "browser-extensions-automation",
+    "relatedServiceSlugs": ["browser-extensions-automation"],
+    "category": "Browser Extension",
+    "mockupVariant": "automation",
+    "previewImage": "",
+    "summary": "Chrome extension that pulls verified records from the central server and fills repetitive government portal fields automatically.",
+    "highlights": [
+      "Queue-based bulk form population",
+      "Field validation before portal submission",
+      "Eliminates repetitive manual re-typing"
+    ]
+  },
+  {
+    "id": "print-biller-portal-sample",
+    "slug": "print-biller-portal-sample",
+    "title": "Village Property Tax Biller & Print Portal",
+    "serviceSlug": "business-websites-portfolios",
+    "relatedServiceSlugs": ["business-websites-portfolios", "bug-fixing-maintenance-amc"],
+    "category": "Web Portal & Print",
+    "mockupVariant": "website",
+    "previewImage": "",
+    "summary": "Clean print-ready web utility that formats thousands of property tax bills accurately for bulk printing and village distribution.",
+    "highlights": [
+      "Exact A4 print-margin alignment",
+      "Batch bill lookup by village and ward",
+      "Zero-clutter typography for fast printing"
+    ]
+  },
+  {
+    "id": "offline-pos-desktop-sample",
+    "slug": "offline-pos-desktop-sample",
+    "title": "Offline Billing & Godown Desktop Concept",
+    "serviceSlug": "windows-desktop-software",
+    "relatedServiceSlugs": ["windows-desktop-software"],
+    "category": "Windows Desktop UI",
+    "mockupVariant": "desktop",
+    "previewImage": "",
+    "summary": "Keyboard-first Windows desktop layout engineered for local retail counters, offline stock lookup, and fast thermal slip printing.",
+    "highlights": [
+      "Runs smoothly without active internet",
+      "Instant SKU and party ledger lookup",
+      "Local backup export with cloud sync option"
+    ]
+  },
+  {
+    "id": "ai-lead-assistant-sample",
+    "slug": "ai-lead-assistant-sample",
+    "title": "Smart Inquiry & PDF Extraction Drawer",
+    "serviceSlug": "ai-integrations-chatbots",
+    "relatedServiceSlugs": ["ai-integrations-chatbots"],
+    "category": "AI Workflow UI",
+    "mockupVariant": "ai",
+    "previewImage": "",
+    "summary": "Modular chat widget and structured invoice-extraction flow designed to answer customer FAQs and hand qualified leads to WhatsApp.",
+    "highlights": [
+      "Instant FAQ responses grounded in business JSON",
+      "One-tap WhatsApp or call escalation",
+      "Structured JSON extraction preview from PDFs"
+    ]
+  },
+  {
+    "id": "plusfolio-identity-sample",
+    "slug": "plusfolio-identity-sample",
+    "title": "PlusFolio Digital Identity Showcase",
+    "serviceSlug": "ui-ux-design-prototyping",
+    "relatedServiceSlugs": ["ui-ux-design-prototyping", "business-websites-portfolios"],
+    "category": "Product Design System",
+    "mockupVariant": "design",
+    "previewImage": "",
+    "summary": "Clean visual portfolio layout system balancing typography, structured project cards, and fast mobile navigation.",
+    "highlights": [
+      "Modular section blocks driven by JSON",
+      "Crisp contrast across desktop and mobile",
+      "Direct contact and resume/link focus"
+    ]
+  },
+  {
+    "id": "boutique-order-ledger-sample",
+    "slug": "boutique-order-ledger-sample",
+    "title": "Mr. Darji Measurement & Order Workspace",
+    "serviceSlug": "custom-web-applications",
+    "relatedServiceSlugs": ["custom-web-applications", "ui-ux-design-prototyping"],
+    "category": "Vertical SaaS UI",
+    "mockupVariant": "boutique",
+    "previewImage": "",
+    "summary": "Purpose-built tailoring interface organizing customer profiles, body measurements, stitching due dates, and balance payments.",
+    "highlights": [
+      "Fast garment measurement cards",
+      "Clear pending vs. ready delivery timeline",
+      "Simple balance payment tracking"
+    ]
+  }
+]

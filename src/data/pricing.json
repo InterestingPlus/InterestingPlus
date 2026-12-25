@@ -1,0 +1,86 @@
+{
+  "milestoneNote": "40% Kickoff · 30% Mid-Demo · 30% Final Handover",
+  "disclaimer": "All prices are starting estimates in INR. Final quotes depend on exact screen count, integrations, and timeline — locked transparently before kickoff.",
+  "tiers": [
+    {
+      "id": "starter-website",
+      "name": "Starter Business Website",
+      "price": "₹6,999+",
+      "unit": "one-time",
+      "timeline": "1–2 weeks",
+      "bestFor": "Shops, local businesses, agencies, and professionals who need a fast, credible web presence.",
+      "featured": false,
+      "serviceSlug": "business-websites-portfolios",
+      "includes": [
+        "Mobile-first responsive design",
+        "SEO setup & social share previews",
+        "WhatsApp, call & validated inquiry form",
+        "30-day post-handover bug-fix warranty"
+      ]
+    },
+    {
+      "id": "custom-web-desktop",
+      "name": "Custom Web App / Desktop Software",
+      "price": "₹18,999+",
+      "unit": "one-time",
+      "timeline": "3–6 weeks",
+      "bestFor": "Growing businesses replacing spreadsheets with inventory, billing, CRM, or offline Windows tools.",
+      "featured": true,
+      "serviceSlug": "custom-web-applications",
+      "includes": [
+        "Tailored screens & role-based logins",
+        "Custom database & printable reports",
+        "Weekly live staging demo links",
+        "Deployment, training & 30-day warranty"
+      ]
+    },
+    {
+      "id": "full-ecosystem",
+      "name": "Full Business Ecosystem",
+      "price": "₹34,999+",
+      "unit": "one-time",
+      "timeline": "6–10 weeks",
+      "bestFor": "Teams needing Web + Mobile App + Automation running smoothly on one shared backend.",
+      "featured": false,
+      "serviceSlug": "backend-api-cloud-engineering",
+      "includes": [
+        "Unified Node.js API & database core",
+        "Web dashboard + Android app + extension",
+        "Hybrid low-cost cloud storage setup",
+        "Priority milestone reviews & handover"
+      ]
+    },
+    {
+      "id": "ai-addon",
+      "name": "AI Integration / Chatbot Add-on",
+      "price": "₹9,999+",
+      "unit": "one-time",
+      "timeline": "1–3 weeks",
+      "bestFor": "Adding 24/7 customer replies, lead capture, or automated PDF/invoice extraction to existing tools.",
+      "featured": false,
+      "serviceSlug": "ai-integrations-chatbots",
+      "includes": [
+        "Custom website or WhatsApp assistant flow",
+        "Grounded answers from your business data",
+        "Human/WhatsApp fallback handoff",
+        "Safe server-side API configuration"
+      ]
+    },
+    {
+      "id": "maintenance-amc",
+      "name": "Bug Fixing / Monthly Care (AMC)",
+      "price": "₹1,999",
+      "unit": "per month",
+      "timeline": "Ongoing support",
+      "bestFor": "Code rescue, speed upgrades, regular backups, and dependable support without hiring full-time.",
+      "featured": false,
+      "serviceSlug": "bug-fixing-maintenance-amc",
+      "includes": [
+        "Scheduled DB & asset backups",
+        "Uptime checks & minor UI tweaks",
+        "Priority WhatsApp troubleshooting",
+        "Per-task quotes available for one-time fixes"
+      ]
+    }
+  ]
+}

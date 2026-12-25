@@ -1,0 +1,66 @@
+[
+  {
+    "slug": "plusfolio",
+    "name": "PlusFolio",
+    "tagline": "Modern portfolio and digital identity platform built for creators, developers, and independent professionals.",
+    "status": "Live / In-House",
+    "category": "Portfolio Platform",
+    "mockupVariant": "plusfolio",
+    "coverImage": "",
+    "demoUrl": "https://jatinporiya.netlify.app",
+    "demoLabel": "View Live Example",
+    "summary": "PlusFolio helps professionals present their work, skills, and contact details in a fast, structured digital identity page without wrestling with complex website builders.",
+    "features": [
+      {
+        "title": "Clean Identity Architecture",
+        "description": "Structured sections for bio, featured projects, experience, and direct contact links that read clearly on mobile and desktop."
+      },
+      {
+        "title": "Zero-Bloat Speed",
+        "description": "Lightweight frontend rendering engineered for instant loading on shared WhatsApp and LinkedIn links."
+      },
+      {
+        "title": "JSON-Driven Updates",
+        "description": "Swap projects, links, and role highlights cleanly without breaking layout alignment."
+      },
+      {
+        "title": "SEO-Ready Metadata",
+        "description": "Proper page titles, descriptions, and social share tags so links preview sharply everywhere."
+      }
+    ],
+    "techStack": ["React.js", "Tailwind CSS", "Vite", "Responsive SEO"],
+    "idealFor": ["Developers & Designers", "Freelancers & Consultants", "Founders", "Small Studios"]
+  },
+  {
+    "slug": "mr-darji",
+    "name": "Mr. Darji",
+    "tagline": "Smart tailoring and boutique management workspace for customer measurements, order tracking, and delivery schedules.",
+    "status": "In-House Product",
+    "category": "Boutique Management",
+    "mockupVariant": "mrdarji",
+    "coverImage": "",
+    "demoUrl": "",
+    "demoLabel": "Request Product Demo",
+    "summary": "Mr. Darji replaces dog-eared measurement notebooks with a simple digital desk where tailors and boutiques can store customer measurements, track stitching deadlines, and manage balances cleanly.",
+    "features": [
+      {
+        "title": "Digital Measurement Book",
+        "description": "Store shirt, trouser, kurta, and custom garment specs once and pull them up in seconds on repeat orders."
+      },
+      {
+        "title": "Order & Delivery Timeline",
+        "description": "See pending, cutting, stitching, and ready-for-pickup orders sorted by promised delivery date."
+      },
+      {
+        "title": "Advance & Balance Tracking",
+        "description": "Log advance deposits and remaining amounts clearly for every customer bill."
+      },
+      {
+        "title": "Simple Counter Interface",
+        "description": "Built in plain, uncluttered language so shop staff learn it in minutes with zero training manual."
+      }
+    ],
+    "techStack": ["React.js", "Node.js", "MongoDB", "Mobile-First UI"],
+    "idealFor": ["Tailoring Shops", "Menswear & Bridal Boutiques", "Custom Garment Studios", "Alteration Counters"]
+  }
+]

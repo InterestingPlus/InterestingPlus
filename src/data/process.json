@@ -1,0 +1,54 @@
+{
+  "steps": [
+    {
+      "number": "01",
+      "icon": "PhoneCall",
+      "title": "Free Discovery Call",
+      "summary": "Share how your business currently operates and where staff lose time. We clarify what is worth building and what is not."
+    },
+    {
+      "number": "02",
+      "icon": "FileCheck2",
+      "title": "Scope & Digital Contract",
+      "summary": "Clear feature list, realistic timeline, and milestone pricing locked upfront so you know exactly what you are paying for."
+    },
+    {
+      "number": "03",
+      "icon": "MonitorPlay",
+      "title": "Weekly Visual Demos",
+      "summary": "Click through a live staging link every week as screens are built. Catch tweaks early with zero end-of-project surprises."
+    },
+    {
+      "number": "04",
+      "icon": "Rocket",
+      "title": "Testing & Handover",
+      "summary": "Full quality testing, live deployment, short staff training walkthrough, and clean ownership transfer of your code and accounts."
+    },
+    {
+      "number": "05",
+      "icon": "ShieldCheck",
+      "title": "Post-Delivery Care",
+      "summary": "30 days of complimentary bug-fix warranty plus optional affordable monthly maintenance (AMC) as your business grows."
+    }
+  ],
+  "policies": [
+    {
+      "icon": "RefreshCw",
+      "title": "Revisions Policy",
+      "highlight": "2–3 structured rounds per milestone",
+      "description": "Every milestone includes 2–3 clear revision rounds to polish wording, layout, and agreed workflows. New out-of-scope features or full refactoring are quoted transparently before work starts."
+    },
+    {
+      "icon": "Shield",
+      "title": "Post-Delivery Warranty",
+      "highlight": "30 days complimentary bug-fix support",
+      "description": "After final handover, any technical bug or broken flow inside the agreed scope is fixed at zero additional cost for 30 calendar days."
+    },
+    {
+      "icon": "LifeBuoy",
+      "title": "Monthly Maintenance (AMC)",
+      "highlight": "Optional from ₹1,999/mo",
+      "description": "Affordable ongoing peace of mind covering scheduled backups, uptime monitoring, minor UI updates, and priority WhatsApp support whenever your team needs help."
+    }
+  ]
+}

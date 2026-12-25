@@ -1,0 +1,64 @@
+{
+  "name": "INTERESTING Plus",
+  "legalName": "INTERESTING Plus Software Studio",
+  "tagline": "Web Apps, Mobile Apps, Desktop Software, AI & Automation — Built for Growing Businesses",
+  "heroHeadline": "Custom software built for real business workflows.",
+  "heroSubheadline": "Web apps, Android & iOS apps, Windows desktop tools, browser extensions, and practical AI integrations — engineered without bloated templates at transparent milestone pricing.",
+  "positioning": "Modern, custom-engineered digital products with clear onboarding, visual proof of real client work, and affordable milestone-based pricing.",
+  "logo": "/assets/aistudio/logo_056ef402.jpg",
+  "website": "https://interestingplus.qzz.io",
+  "location": "Rajula, Gujarat - 365560, India",
+  "city": "Rajula",
+  "region": "Gujarat",
+  "postalCode": "365560",
+  "country": "IN",
+  "contact": {
+    "phoneDisplay": "+91 72018 40095",
+    "phoneRaw": "+917201840095",
+    "email": "jatin@interestingplus.qzz.io",
+    "whatsappUrl": "https://wa.me/917201840095",
+    "whatsappNumber": "917201840095",
+    "responseTime": "Usually responds within 2 business hours",
+    "workingHours": "Mon – Sat, 9:30 AM – 7:30 PM IST"
+  },
+  "founderPortfolioUrl": "https://jatinporiya.netlify.app",
+  "socials": [
+    { "label": "Founder Portfolio", "url": "https://jatinporiya.netlify.app" },
+    { "label": "WhatsApp Direct", "url": "https://wa.me/917201840095" },
+    { "label": "Email Studio", "url": "mailto:jatin@interestingplus.qzz.io" }
+  ],
+  "metrics": [
+    { "value": "9", "label": "Core engineering services", "detail": "Web to Desktop & AI" },
+    { "value": "4-in-1", "label": "Unified ecosystem shipped", "detail": "A.F. Infosys GovTech" },
+    { "value": "6 wks", "label": "Phase 1 MVP delivery", "detail": "Weekly staging demos" },
+    { "value": "30 days", "label": "Free post-handover care", "detail": "Bug-fix warranty included" }
+  ],
+  "seoDefaults": {
+    "titleSuffix": " | INTERESTING Plus",
+    "defaultTitle": "INTERESTING Plus — Custom Web, Mobile, Desktop & AI Software",
+    "defaultDescription": "INTERESTING Plus builds custom web apps, mobile apps, Windows desktop software, browser automation, and AI integrations at transparent startup-friendly pricing.",
+    "ogImage": "/assets/aistudio/logo_056ef402.jpg"
+  },
+  "features": {
+    "enableChatbot": true,
+    "enableClientPortal": false
+  },
+  "moatHighlights": [
+    {
+      "title": "Custom-Engineered, Never Bloated",
+      "description": "Every workflow is shaped around how your team actually works — no slow, plugin-heavy templates that break during updates."
+    },
+    {
+      "title": "One Unified Backend",
+      "description": "Your website, Android app, Windows tool, and browser extension stay synced through a single cost-efficient server and database."
+    },
+    {
+      "title": "Milestone-Based Pricing",
+      "description": "Start with a clear scope and pay in 40 / 30 / 30 milestones tied to working demos you can click and verify yourself."
+    },
+    {
+      "title": "Direct Founder Engineering",
+      "description": "Work directly with the architect building your product instead of getting handed off across agency account managers."
+    }
+  ]
+}

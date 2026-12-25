@@ -1,0 +1,283 @@
+[
+  {
+    "slug": "business-websites-portfolios",
+    "indexLabel": "01",
+    "category": "Web & Brand",
+    "title": "Business Websites, Landing Pages & Portfolios",
+    "shortTitle": "Business Websites",
+    "shortTagline": "Fast, mobile-ready company websites and landing pages engineered to turn visitors into WhatsApp and call inquiries.",
+    "overview": "Give your business a sharp, credible online presence that loads instantly on mobile networks, ranks cleanly on Google, and makes it effortless for customers to understand what you offer and reach out.",
+    "icon": "Globe",
+    "coverImage": "",
+    "mockupVariant": "website",
+    "startingPrice": "₹6,999+",
+    "deliveryTime": "1–2 weeks",
+    "featured": true,
+    "useCaseIdeas": [
+      { "label": "Company Official Websites", "summary": "Clear service pages, proof, and direct WhatsApp/call inquiry flows" },
+      { "label": "High-Converting Product Landing Pages", "summary": "Focused single-offer pages built for ads and launch campaigns" },
+      { "label": "Personal & Agency Portfolios", "summary": "Structured project showcases with case studies and contact forms" },
+      { "label": "Local Business & Shop Websites", "summary": "Google-friendly presence with catalog preview, hours, and directions" },
+      { "label": "Service Booking Pages", "summary": "Simple inquiry and slot-request pages for clinics, studios, and consultants" }
+    ],
+    "deliverables": [
+      "Responsive mobile-first design tailored to your brand",
+      "Dynamic SEO titles, meta descriptions, and Schema.org markup",
+      "Direct WhatsApp, click-to-call, and validated inquiry forms",
+      "Fast static or edge deployment with SSL and analytics hookup"
+    ],
+    "techStack": ["React.js", "Vite", "Tailwind CSS", "Framer Motion", "Technical SEO"],
+    "workSampleIds": ["print-biller-portal-sample", "plusfolio-identity-sample"],
+    "clientProofIds": ["af-infosys-govtech-ecosystem"]
+  },
+  {
+    "slug": "custom-web-applications",
+    "indexLabel": "02",
+    "category": "Core Systems",
+    "title": "Custom Web Applications (SaaS, Portals & Systems)",
+    "shortTitle": "Custom Web Apps",
+    "shortTagline": "Replace messy spreadsheets with tailored web portals for inventory, billing, CRM, attendance, and operations.",
+    "overview": "When off-the-shelf software forces your staff into workarounds, we build the exact dashboard, portal, or SaaS system your operations need — with role-based logins, instant search, automated calculations, and clean reports.",
+    "icon": "LayoutDashboard",
+    "coverImage": "",
+    "mockupVariant": "dashboard",
+    "startingPrice": "₹18,999+",
+    "deliveryTime": "3–6 weeks",
+    "featured": true,
+    "useCaseIdeas": [
+      { "label": "Stock & Inventory Management", "summary": "Real-time item tracking, low-stock alerts, and warehouse logs" },
+      { "label": "Custom E-Commerce Stores", "summary": "Catalog, cart, checkout, order tracking, and admin controls" },
+      { "label": "Lead & Sales CRM", "summary": "Track inquiries, follow-ups, staff assignments, and conversion stages" },
+      { "label": "Billing, Invoicing & Tax Systems", "summary": "Instant PDF bills, tax head calculators, and payment ledgers" },
+      { "label": "Staff Attendance & Payroll Dashboards", "summary": "Daily records, automatic wage calculations, and monthly slips" },
+      { "label": "School / Clinic / Gym Management Portals", "summary": "Members, schedules, fee reminders, and progress history" },
+      { "label": "Multi-Vendor & B2B Order Portals", "summary": "Dealer pricing tiers, bulk order sheets, and dispatch status" },
+      { "label": "Custom Admin Panels", "summary": "Clean internal control centers to run your entire business from one browser" }
+    ],
+    "deliverables": [
+      "Role-based login system (Admin, Manager, Staff, Client)",
+      "Interactive tables, filters, search, and printable PDF/CSV exports",
+      "Real-time database connected to automated backups",
+      "Live staging link updated weekly during development"
+    ],
+    "techStack": ["React.js", "Node.js", "Express", "MongoDB", "Tailwind CSS", "JWT Auth"],
+    "workSampleIds": ["akarni-crm-dashboard-sample", "boutique-order-ledger-sample"],
+    "clientProofIds": ["af-infosys-govtech-ecosystem"]
+  },
+  {
+    "slug": "mobile-app-development",
+    "indexLabel": "03",
+    "category": "Mobile & Field",
+    "title": "Cross-Platform Mobile Apps (Android & iOS)",
+    "shortTitle": "Mobile Apps",
+    "shortTagline": "Native-feeling Android and iOS apps for field teams, delivery tracking, customer ordering, and internal utilities.",
+    "overview": "Put your workflow right in the hands of field staff or customers. One clean React Native codebase delivers both Android (Play Store or private APK) and iOS apps synced to your main dashboard.",
+    "icon": "Smartphone",
+    "coverImage": "",
+    "mockupVariant": "mobile",
+    "startingPrice": "₹24,999+",
+    "deliveryTime": "4–6 weeks",
+    "featured": true,
+    "useCaseIdeas": [
+      { "label": "Field Survey & Data Collection Apps", "summary": "Structured forms, photo capture, GPS tags, and instant server sync" },
+      { "label": "Delivery & Staff Tracking Apps", "summary": "Assigned tasks, status updates, proof of delivery, and visit logs" },
+      { "label": "Customer Ordering & E-Commerce Apps", "summary": "Fast browsing, repeat orders, push alerts, and order history" },
+      { "label": "Service Booking Apps", "summary": "Appointment requests, technician slots, and WhatsApp confirmations" },
+      { "label": "Internal Company Utility Apps", "summary": "Private APK builds for inspections, approvals, or stock checks" }
+    ],
+    "deliverables": [
+      "Cross-platform React Native Android & iOS codebase",
+      "Camera, photo upload, form validation, and offline draft support",
+      "Private APK packaging or Play Store release guidance",
+      "Connected live to your central web admin panel"
+    ],
+    "techStack": ["React Native", "Expo", "REST APIs", "AsyncStorage", "Node.js"],
+    "workSampleIds": ["field-survey-mobile-sample"],
+    "clientProofIds": ["af-infosys-govtech-ecosystem"]
+  },
+  {
+    "slug": "windows-desktop-software",
+    "indexLabel": "04",
+    "category": "Desktop & Offline",
+    "title": "Windows Desktop Software & Offline Applications",
+    "shortTitle": "Desktop Software",
+    "shortTagline": "Reliable Windows desktop apps built for fast counters, local godowns, and offline-first billing or reporting.",
+    "overview": "Shops, factories, and offices cannot stop working when the internet drops. We build lightweight Windows applications that run locally at full speed, support thermal/A4 printers, and sync cleanly when back online.",
+    "icon": "Monitor",
+    "coverImage": "",
+    "mockupVariant": "desktop",
+    "startingPrice": "₹18,999+",
+    "deliveryTime": "3–5 weeks",
+    "featured": true,
+    "useCaseIdeas": [
+      { "label": "Offline-First Billing & POS Software", "summary": "Fast keyboard-first invoicing with local storage and receipt printing" },
+      { "label": "Local Inventory & Godown Management", "summary": "Track inward/outward stock, batches, and reorder counts offline" },
+      { "label": "Desktop Accounting & Report Generators", "summary": "Daily ledgers, tax summaries, and one-click Excel/PDF exports" },
+      { "label": "Data Entry & File Processing Utilities", "summary": "Batch rename, parse CSV/Excel sheets, and clean large records locally" },
+      { "label": "Custom Windows Business Tools", "summary": "Desktop wrappers (Electron / Tauri) tailored for office PCs" }
+    ],
+    "deliverables": [
+      "Installable Windows (.exe) application with auto-save safety",
+      "Keyboard-friendly UI engineered for high-speed counter work",
+      "Local SQLite/JSON storage with optional cloud backup sync",
+      "Direct print templates for A4 invoices and thermal slips"
+    ],
+    "techStack": ["Electron", "Tauri", "React.js", "SQLite", "Node.js"],
+    "workSampleIds": ["offline-pos-desktop-sample"],
+    "clientProofIds": []
+  },
+  {
+    "slug": "browser-extensions-automation",
+    "indexLabel": "05",
+    "category": "Automation",
+    "title": "Browser Extensions & Workflow Automation",
+    "shortTitle": "Extensions & Automation",
+    "shortTagline": "Eliminate hours of repetitive copy-paste work with custom Chrome extensions, portal autofill, and WhatsApp pipelines.",
+    "overview": "If your staff spends hours copying records between Excel, government portals, WhatsApp, and your database, we automate the whole pipeline with secure browser extensions and background sync scripts.",
+    "icon": "Workflow",
+    "coverImage": "",
+    "mockupVariant": "automation",
+    "startingPrice": "₹9,999+",
+    "deliveryTime": "1–3 weeks",
+    "featured": true,
+    "useCaseIdeas": [
+      { "label": "Portal Auto Data-Entry Extensions", "summary": "Bulk-fill government or business web forms directly from your server" },
+      { "label": "WhatsApp API Bill & Alert Dispatch", "summary": "Automatically send PDF bills, reminders, and status updates to clients" },
+      { "label": "Google Sheets & Drive Auto-Sync", "summary": "Mirror records to live spreadsheets and organized Drive folders" },
+      { "label": "Repetitive Clerical Task Automation", "summary": "Turn multi-step daily admin routines into a single click" },
+      { "label": "Web Scraping & Report Automation", "summary": "Collect structured summaries and generate ready-to-share reports" }
+    ],
+    "deliverables": [
+      "Custom Chrome/Edge Manifest V3 extension ready for team install",
+      "Secure queue handling with retry logs and duplicate protection",
+      "Live sync with your Node.js API or Google Sheets backend",
+      "Step-by-step installation guide and staff walkthrough video"
+    ],
+    "techStack": ["Chrome MV3", "JavaScript", "Node.js", "Google Sheets API", "WhatsApp API"],
+    "workSampleIds": ["portal-autofill-extension-sample"],
+    "clientProofIds": ["af-infosys-govtech-ecosystem"]
+  },
+  {
+    "slug": "ai-integrations-chatbots",
+    "indexLabel": "06",
+    "category": "AI & Smart Tools",
+    "title": "AI Integrations & Smart Chatbots",
+    "shortTitle": "AI Integrations",
+    "shortTagline": "Practical AI assistants for 24/7 customer replies, lead capture, invoice PDF extraction, and smart internal search.",
+    "overview": "Skip hype and add AI where it actually saves hours or captures leads. We connect reliable LLM workflows directly to your website, WhatsApp, PDF documents, and internal business data.",
+    "icon": "Sparkles",
+    "coverImage": "",
+    "mockupVariant": "ai",
+    "startingPrice": "₹9,999+",
+    "deliveryTime": "1–3 weeks",
+    "featured": true,
+    "useCaseIdeas": [
+      { "label": "24/7 Website AI Support & Lead Chatbots", "summary": "Answer common service questions and qualify leads automatically" },
+      { "label": "WhatsApp AI Assistants", "summary": "Auto-reply to pricing, booking, and order-status queries" },
+      { "label": "Automated PDF & Invoice Data Extraction", "summary": "Read scanned bills or forms straight into structured spreadsheets" },
+      { "label": "Smart Search & Knowledge-Base Tools", "summary": "Let staff query SOPs, catalogs, and past notes in plain English" },
+      { "label": "Custom LLM Workflow Integrations", "summary": "Summarize calls, draft emails, and categorize incoming tickets" }
+    ],
+    "deliverables": [
+      "Grounded prompt & context setup matched to your real business info",
+      "Clean embedded chat drawer or API webhook integration",
+      "Safe server-side API key handling and usage guardrails",
+      "Fallback handoff to WhatsApp or human team when needed"
+    ],
+    "techStack": ["Gemini / OpenAI APIs", "Node.js", "RAG Search", "Webhooks", "React.js"],
+    "workSampleIds": ["ai-lead-assistant-sample"],
+    "clientProofIds": []
+  },
+  {
+    "slug": "backend-api-cloud-engineering",
+    "indexLabel": "07",
+    "category": "Core Systems",
+    "title": "Backend Systems, Custom APIs & Database Architecture",
+    "shortTitle": "Backend & APIs",
+    "shortTagline": "One clean, secure backend powering your web app, mobile app, desktop tool, and browser extension together.",
+    "overview": "Great software starts with a dependable core. We design fast REST APIs, role-based authentication, payment integrations, and hybrid cost-optimized storage so your software scales without huge monthly server bills.",
+    "icon": "Server",
+    "coverImage": "",
+    "mockupVariant": "backend",
+    "startingPrice": "₹14,999+",
+    "deliveryTime": "2–4 weeks",
+    "featured": false,
+    "useCaseIdeas": [
+      { "label": "Unified Multi-Platform Backend", "summary": "Run Web, Android, Desktop, and Extension from 1 shared server" },
+      { "label": "REST API Development", "summary": "Clean documented endpoints connecting apps and partner systems" },
+      { "label": "Payment Gateway & Third-Party APIs", "summary": "Razorpay, UPI, SMS, email, and shipping carrier integrations" },
+      { "label": "Hybrid Cost-Optimized Cloud Storage", "summary": "Combine MongoDB with Google Sheets & Drive to lower hosting bills" },
+      { "label": "Secure JWT & Role-Based Auth", "summary": "Granular permissions so each employee sees only what they need" }
+    ],
+    "deliverables": [
+      "Clean REST API with structured error handling and validation",
+      "Database schema design, indexing, and automated export backups",
+      "Role-based JWT auth middleware and rate limiting",
+      "Cloud deployment setup with environment variable documentation"
+    ],
+    "techStack": ["Node.js", "Express", "MongoDB", "Google Drive API", "JWT", "Razorpay"],
+    "workSampleIds": ["akarni-crm-dashboard-sample"],
+    "clientProofIds": ["af-infosys-govtech-ecosystem"]
+  },
+  {
+    "slug": "bug-fixing-maintenance-amc",
+    "indexLabel": "08",
+    "category": "Care & Support",
+    "title": "Bug Fixing, Code Rescue, SEO & Monthly Maintenance (AMC)",
+    "shortTitle": "Maintenance & Fixes",
+    "shortTagline": "Fix broken apps built by others, speed up slow websites, add new features, and keep backups running every month.",
+    "overview": "Already have a website or app that is buggy, slow, or abandoned by a previous freelancer? We diagnose issues quickly, clean up critical bottlenecks, and offer affordable monthly AMC care.",
+    "icon": "Wrench",
+    "coverImage": "",
+    "mockupVariant": "maintenance",
+    "startingPrice": "₹1,999/mo",
+    "deliveryTime": "Same-week fixes",
+    "featured": false,
+    "useCaseIdeas": [
+      { "label": "Fixing Broken Websites & Apps", "summary": "Debug crashes, login failures, API errors, and layout bugs" },
+      { "label": "Performance & Speed Optimization", "summary": "Cut slow load times, compress assets, and optimize database queries" },
+      { "label": "Feature Refactoring & Upgrades", "summary": "Safely add new screens or modules to an existing codebase" },
+      { "label": "Technical SEO Setup", "summary": "Fix meta tags, sitemap, indexing, schema, and Core Web Vitals" },
+      { "label": "Monthly Backups & Priority Support", "summary": "Uptime checks, DB backups, small updates, and WhatsApp priority" }
+    ],
+    "deliverables": [
+      "Root-cause audit report before making risky production changes",
+      "Tested fixes deployed cleanly with rollback safety",
+      "Scheduled database/file backups and uptime monitoring (AMC)",
+      "Direct WhatsApp support channel for urgent issues"
+    ],
+    "techStack": ["React.js", "Node.js", "MongoDB", "Linux / Cloud", "Technical SEO"],
+    "workSampleIds": ["print-biller-portal-sample"],
+    "clientProofIds": []
+  },
+  {
+    "slug": "ui-ux-design-prototyping",
+    "indexLabel": "09",
+    "category": "Design",
+    "title": "UI/UX Design & Interactive Prototypes",
+    "shortTitle": "UI/UX Design",
+    "shortTagline": "Test your product screens before writing heavy code — clear wireframes, clickable flows, and software redesigns.",
+    "overview": "Avoid expensive rework by seeing and clicking through your screens first. We design uncluttered interfaces that non-technical staff and everyday customers understand in seconds.",
+    "icon": "Layers",
+    "coverImage": "",
+    "mockupVariant": "design",
+    "startingPrice": "₹7,999+",
+    "deliveryTime": "1–2 weeks",
+    "featured": false,
+    "useCaseIdeas": [
+      { "label": "Web & Mobile App Wireframes", "summary": "Map every screen, button, and form flow before engineering starts" },
+      { "label": "Interactive Clickable Prototypes", "summary": "Share live flows with partners, staff, or investors to collect feedback" },
+      { "label": "Redesigning Outdated Software", "summary": "Modernize cramped legacy admin tools into clear daily workspaces" },
+      { "label": "Complete Brand Design Systems", "summary": "Reusable colors, typography, cards, and component rules" }
+    ],
+    "deliverables": [
+      "Screen-by-screen user flow and responsive desktop/mobile frames",
+      "Reusable color, spacing, and typography style guide",
+      "Developer-ready component specs with zero guesswork",
+      "2 structured revision rounds included per milestone"
+    ],
+    "techStack": ["Figma", "Interactive React Prototypes", "Tailwind CSS", "Design Systems"],
+    "workSampleIds": ["plusfolio-identity-sample", "boutique-order-ledger-sample"],
+    "clientProofIds": []
+  }
+]
