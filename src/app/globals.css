@@ -1,0 +1,134 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-display: var(--font-plus-jakarta-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-dm-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, monospace;
+
+  --color-ink: #0D0E11;
+  --color-navy-deep: #0C1829;
+  --color-blush: #FDF6F2;
+  --color-blush-border: #EFE4DD;
+  --color-violet-accent: #7C3AED;
+  --color-orchid-accent: #A855F7;
+  --color-coral-accent: #F28B72;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #ffffff;
+    color: #0d0e11;
+    overflow-x: clip;
+  }
+
+  body {
+    overflow-x: clip;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  h1, h2, h3 {
+    text-wrap: balance;
+  }
+
+  /* Lenis smooth scroll base rules */
+  html.lenis, html.lenis body {
+    height: auto;
+  }
+  .lenis.lenis-smooth {
+    scroll-behavior: auto !important;
+  }
+  .lenis.lenis-smooth [data-lenis-prevent] {
+    overscroll-behavior: contain;
+  }
+  .lenis.lenis-stopped {
+    overflow: hidden;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Signature reference gradient: Soft Royal Violet -> Orchid -> Warm Coral/Peach */
+.brand-gradient-text {
+  background: linear-gradient(96deg, #7C5CFA 0%, #B46AEF 48%, #F48F78 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+  padding-bottom: 0.08em;
+}
+
+.brand-gradient-kicker {
+  background: linear-gradient(95deg, #7C5CFA 0%, #C069D9 52%, #EA7D6C 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.warm-showcase-surface {
+  background: linear-gradient(145deg, #FBD5A3 0%, #FEC598 48%, #FBA493 100%);
+}
+
+.lavender-showcase-surface {
+  background: linear-gradient(145deg, #F3EEFF 0%, #FCEBE6 55%, #FFF4E8 100%);
+}
+
+.brand-pill-primary {
+  background-color: #0D0E11;
+  color: #ffffff;
+  border-radius: 9999px;
+  transition: background-color 180ms ease, transform 180ms ease;
+}
+
+.brand-pill-primary:hover {
+  background-color: #23262E;
+}
+
+.brand-pill-secondary {
+  background-color: #ffffff;
+  color: #0D0E11;
+  border: 1px solid #D9DCE3;
+  border-radius: 9999px;
+  transition: border-color 180ms ease, background-color 180ms ease;
+}
+
+.brand-pill-secondary:hover {
+  border-color: #0D0E11;
+  background-color: #FAFAFB;
+}
+
+/* Backwards-compatible alias for crisp primary CTAs */
+.brand-gradient-btn {
+  background-color: #0D0E11;
+  color: #ffffff;
+  border-radius: 9999px;
+  transition: background-color 180ms ease, transform 180ms ease;
+}
+
+.brand-gradient-btn:hover {
+  background-color: #23262E;
+}
+
+.dark-cta-surface {
+  background:
+    radial-gradient(620px circle at 92% 18%, rgba(244, 143, 120, 0.16), transparent 60%),
+    radial-gradient(520px circle at 10% 90%, rgba(124, 92, 250, 0.14), transparent 58%),
+    #0C1829;
+}

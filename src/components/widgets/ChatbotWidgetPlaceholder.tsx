@@ -1,5 +1,7 @@
+'use client';
+
 import { useState } from 'react';
-import { Link } from 'react-router-dom';
+import Link from 'next/link';
 import { AnimatePresence, motion } from 'framer-motion';
 import { ArrowRight, Compass, MessageCircle, PhoneCall, X } from 'lucide-react';
 import { company } from '../../utils/dataHelpers';
@@ -63,7 +65,7 @@ export function ChatbotWidgetPlaceholder() {
               </a>
 
               <Link
-                to="/contact"
+                href="/contact"
                 onClick={() => setOpen(false)}
                 className="flex items-center justify-between rounded-xl border border-slate-200 p-3 text-left transition-colors hover:border-[#7C5CFA]/50 hover:bg-[#FDF6F2]"
               >
@@ -80,7 +82,7 @@ export function ChatbotWidgetPlaceholder() {
               </Link>
 
               <Link
-                to="/services"
+                href="/services"
                 onClick={() => setOpen(false)}
                 className="flex items-center justify-between rounded-xl border border-slate-200 p-3 text-left transition-colors hover:border-[#7C5CFA]/50 hover:bg-[#FDF6F2]"
               >

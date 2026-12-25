@@ -1,4 +1,4 @@
-import { Link } from 'react-router-dom';
+import Link from 'next/link';
 import { ArrowRight, ArrowUpRight } from 'lucide-react';
 import type { ProductItem } from '../../types/data';
 import { ImageFrame } from '../common/ImageFrame';
@@ -20,7 +20,7 @@ export function ProductCard({ product }: { product: ProductItem }) {
           {product.category} · {product.status}
         </p>
         <h3 className="mt-2 font-display text-2xl font-bold tracking-[-0.02em] text-[#0D0E11]">
-          <Link to={`/products/${product.slug}`} className="hover:text-[#6D28D9] transition-colors">
+          <Link href={`/products/${product.slug}`} className="hover:text-[#6D28D9] transition-colors">
             {product.name}
           </Link>
         </h3>
@@ -30,7 +30,7 @@ export function ProductCard({ product }: { product: ProductItem }) {
 
         <div className="mt-auto pt-6 flex items-center justify-between gap-4 border-t border-slate-100">
           <Link
-            to={`/products/${product.slug}`}
+            href={`/products/${product.slug}`}
             className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#0D0E11] hover:text-[#6D28D9] transition-colors"
           >
             Explore product

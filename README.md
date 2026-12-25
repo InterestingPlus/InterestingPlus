@@ -1,20 +1,47 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# INTERESTING Plus — Next.js App Router Website
 
-# Run and deploy your AI Studio app
+**Building Things That Are Actually Interesting.**
 
-This contains everything you need to run your app locally.
+Official website for **INTERESTING Plus Software Studio**, converted to **Next.js 15 (App Router)** with React 19, TypeScript, Tailwind CSS v4, Framer Motion, Lenis smooth scrolling, native SEO metadata, XML sitemap, robots.txt, JSON-LD structured data, and PWA install support.
 
-View your app in AI Studio: https://ai.studio/apps/7b2e5ba6-2b2f-401a-9a11-aa3b71f6093b
+## Quick Start (Local)
 
-## Run Locally
+```bash
+npm install
+npm run dev
+```
 
-**Prerequisites:**  Node.js
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
+## Static HTML Build (Host Anywhere)
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+```bash
+npm run build
+```
+
+This generates pure static HTML, CSS, JS, `sitemap.xml`, `robots.txt`, and `manifest.webmanifest` files inside the **`out/`** folder. Upload the contents of `out/` directly to Netlify, Cloudflare Pages, GitHub Pages, Vercel, AWS S3, or any cPanel/Apache/Nginx static hosting.
+
+To preview the static export locally:
+
+```bash
+npx serve out
+```
+
+## Run Checks
+
+```bash
+npm run lint   # TypeScript type-check (tsc --noEmit)
+npm test       # Unit tests for JSON data helpers and form validation
+```
+
+## Project Structure
+
+- `src/app/` — Next.js App Router pages, layouts, `manifest.ts`, `sitemap.ts`, `robots.ts`, `not-found.tsx`
+- `src/components/` — Modular UI components (`'use client'` only where interactivity is needed)
+- `src/data/` — Single source of truth JSON files (company, services, workSamples, clientProof, products, team, process, pricing)
+- `src/utils/` — Pure TypeScript data helpers, icon map, and unit tests
+- `public/` — Brand logo, PWA PNG icons, and service worker (`sw.js`)
+
+## Editing Content
+
+Update any text, pricing tier, service, work sample, case study, product, or team member directly inside `src/data/*.json` — all pages, metadata, and `sitemap.xml` update automatically.

@@ -1,4 +1,4 @@
-import { Link } from 'react-router-dom';
+import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
 import type { ServiceItem } from '../../types/data';
 import { buildQuoteUrl } from '../../utils/dataHelpers';
@@ -39,7 +39,7 @@ export function ServiceCard({ service, highlightQuery = '' }: ServiceCardProps) 
 
       <h3 className="mt-1.5 font-display text-lg font-bold tracking-[-0.02em] text-[#0D0E11] leading-snug">
         <Link
-          to={`/services/${service.slug}`}
+          href={`/services/${service.slug}`}
           className="hover:text-[#6D28D9] transition-colors focus-visible:outline-2 focus-visible:outline-[#7C5CFA] rounded"
         >
           {service.shortTitle}
@@ -59,7 +59,7 @@ export function ServiceCard({ service, highlightQuery = '' }: ServiceCardProps) 
             return (
               <Link
                 key={idea.label}
-                to={buildQuoteUrl(service.slug, idea.label)}
+                href={buildQuoteUrl(service.slug, idea.label)}
                 className={`rounded-full px-2.5 py-1 text-xs font-medium transition-colors ${
                   isMatched
                     ? 'bg-[#EFEAFF] text-[#5B21B6]'
@@ -72,7 +72,7 @@ export function ServiceCard({ service, highlightQuery = '' }: ServiceCardProps) 
           })}
           {extraCount > 0 && (
             <Link
-              to={`/services/${service.slug}`}
+              href={`/services/${service.slug}`}
               className="px-2 py-1 text-xs font-medium text-slate-500 hover:text-[#6D28D9]"
             >
               +{extraCount} more
@@ -89,7 +89,7 @@ export function ServiceCard({ service, highlightQuery = '' }: ServiceCardProps) 
           </span>
         </div>
         <Link
-          to={`/services/${service.slug}`}
+          href={`/services/${service.slug}`}
           className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#0D0E11] hover:text-[#6D28D9] transition-colors whitespace-nowrap"
         >
           View details

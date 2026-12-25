@@ -1,4 +1,4 @@
-import { Link } from 'react-router-dom';
+import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
 import type { ClientProofItem, WorkSampleItem } from '../../types/data';
 import { ImageFrame } from '../common/ImageFrame';
@@ -22,7 +22,7 @@ export function ClientProofCard({ proof }: { proof: ClientProofItem }) {
             Client Case Study · {proof.client} ({proof.location})
           </p>
           <h3 className="mt-2 font-display text-2xl font-bold tracking-[-0.02em] text-[#0D0E11] leading-snug">
-            <Link to={`/work/${proof.slug}`} className="hover:text-[#6D28D9] transition-colors">
+            <Link href={`/work/${proof.slug}`} className="hover:text-[#6D28D9] transition-colors">
               {proof.title}
             </Link>
           </h3>
@@ -47,7 +47,7 @@ export function ClientProofCard({ proof }: { proof: ClientProofItem }) {
             {proof.timelineBadge} · {proof.partnershipBadge}
           </p>
           <Link
-            to={`/work/${proof.slug}`}
+            href={`/work/${proof.slug}`}
             className="brand-pill-primary inline-flex items-center gap-1.5 px-5 py-2.5 text-sm font-semibold whitespace-nowrap"
           >
             Read case study
@@ -87,13 +87,13 @@ export function WorkSampleCard({ sample }: { sample: WorkSampleItem }) {
         </ul>
         <div className="mt-auto pt-5 flex items-center justify-between border-t border-slate-100 text-sm">
           <Link
-            to={`/services/${sample.serviceSlug}`}
+            href={`/services/${sample.serviceSlug}`}
             className="font-medium text-slate-600 hover:text-[#0D0E11] transition-colors"
           >
             Related service
           </Link>
           <Link
-            to={buildQuoteUrl(sample.serviceSlug, sample.title)}
+            href={buildQuoteUrl(sample.serviceSlug, sample.title)}
             className="inline-flex items-center gap-1 font-semibold text-[#0D0E11] hover:text-[#6D28D9] transition-colors"
           >
             Build similar

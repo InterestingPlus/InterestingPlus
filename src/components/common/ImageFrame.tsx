@@ -1,3 +1,5 @@
+'use client';
+
 import { useState } from 'react';
 import type { MockupVariant } from '../../types/data';
 import { MockupCanvas } from './MockupCanvas';

@@ -1,4 +1,4 @@
-import { Link } from 'react-router-dom';
+import Link from 'next/link';
 import { ArrowUpRight, Mail, MapPin, Phone } from 'lucide-react';
 import { company, services } from '../../utils/dataHelpers';
 import { PWAInstallButton } from './PWAInstallButton';
@@ -12,7 +12,7 @@ export function Footer() {
         <div className="grid grid-cols-1 gap-10 md:grid-cols-2 lg:grid-cols-4">
           {/* Brand summary */}
           <div className="space-y-4">
-            <Link to="/" className="inline-flex items-center gap-2.5">
+            <Link href="/" className="inline-flex items-center gap-2.5">
               <img
                 src={company.logo}
                 alt="INTERESTING Plus logo"
@@ -48,7 +48,7 @@ export function Footer() {
               {services.slice(0, 6).map((service) => (
                 <li key={service.slug}>
                   <Link
-                    to={`/services/${service.slug}`}
+                    href={`/services/${service.slug}`}
                     className="text-slate-300 hover:text-white transition-colors"
                   >
                     {service.shortTitle}
@@ -56,7 +56,7 @@ export function Footer() {
                 </li>
               ))}
               <li>
-                <Link to="/services" className="text-[#F48F78] hover:text-white font-medium transition-colors">
+                <Link href="/services" className="text-[#F48F78] hover:text-white font-medium transition-colors">
                   View all 9 services
                 </Link>
               </li>
@@ -70,27 +70,27 @@ export function Footer() {
             </h3>
             <ul className="space-y-2.5 text-sm">
               <li>
-                <Link to="/work" className="text-slate-300 hover:text-white transition-colors">
+                <Link href="/work" className="text-slate-300 hover:text-white transition-colors">
                   Work &amp; Case Studies
                 </Link>
               </li>
               <li>
-                <Link to="/products" className="text-slate-300 hover:text-white transition-colors">
+                <Link href="/products" className="text-slate-300 hover:text-white transition-colors">
                   In-House Products
                 </Link>
               </li>
               <li>
-                <Link to="/about" className="text-slate-300 hover:text-white transition-colors">
+                <Link href="/about" className="text-slate-300 hover:text-white transition-colors">
                   About &amp; Team
                 </Link>
               </li>
               <li>
-                <Link to="/portal" className="text-slate-300 hover:text-white transition-colors">
+                <Link href="/portal" className="text-slate-300 hover:text-white transition-colors">
                   Client Portal
                 </Link>
               </li>
               <li>
-                <Link to="/contact" className="text-slate-300 hover:text-white transition-colors">
+                <Link href="/contact" className="text-slate-300 hover:text-white transition-colors">
                   Request a Free Quote
                 </Link>
               </li>

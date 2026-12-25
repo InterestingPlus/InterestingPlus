@@ -1,4 +1,4 @@
-import { Link } from 'react-router-dom';
+import Link from 'next/link';
 import { ArrowUpRight } from 'lucide-react';
 import type { UseCaseIdea } from '../../types/data';
 import { buildQuoteUrl } from '../../utils/dataHelpers';
@@ -14,7 +14,7 @@ export function UseCaseIdeasGrid({ serviceSlug, ideas }: UseCaseIdeasGridProps) 
       {ideas.map((idea) => (
         <Link
           key={idea.label}
-          to={buildQuoteUrl(serviceSlug, idea.label)}
+          href={buildQuoteUrl(serviceSlug, idea.label)}
           className="group flex flex-col justify-between rounded-2xl border border-[#EDE4DE] bg-white p-5 transition-all duration-200 hover:border-[#7C5CFA]/50 hover:shadow-[0_10px_28px_rgba(13,14,17,0.05)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#7C5CFA]"
         >
           <div>
