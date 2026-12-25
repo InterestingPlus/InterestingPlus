@@ -11,7 +11,7 @@ export function ArchitectureFlow({ nodes }: ArchitectureFlowProps) {
   const activeNode = nodes[activeIndex] ?? nodes[0];
 
   return (
-    <div className="rounded-2xl border border-slate-200 bg-white p-5 sm:p-7">
+    <div className="rounded-[24px] border border-[#EDE4DE] bg-white p-5 sm:p-7 shadow-[0_10px_32px_rgba(13,14,17,0.04)]">
       <div className="grid grid-cols-1 gap-3 md:grid-cols-5 items-stretch">
         {nodes.map((node, index) => {
           const isActive = index === activeIndex;
@@ -21,15 +21,15 @@ export function ArchitectureFlow({ nodes }: ArchitectureFlowProps) {
                 type="button"
                 onClick={() => setActiveIndex(index)}
                 aria-pressed={isActive}
-                className={`flex-1 rounded-xl border p-4 text-left transition-all duration-200 focus-visible:outline-2 focus-visible:outline-[#0EA5E9] ${
+                className={`flex-1 rounded-2xl border p-4 text-left transition-all duration-200 focus-visible:outline-2 focus-visible:outline-[#7C5CFA] ${
                   isActive
-                    ? 'border-[#0EA5E9] bg-[#0B1120] text-white shadow-sm'
-                    : 'border-slate-200 bg-[#F8FAFC] text-[#0B1120] hover:border-slate-300'
+                    ? 'border-[#0D0E11] bg-[#0D0E11] text-white shadow-sm'
+                    : 'border-[#EDE4DE] bg-[#FDF6F2]/70 text-[#0D0E11] hover:border-[#7C5CFA]/40'
                 }`}
               >
                 <div
                   className={`font-mono text-xs tabular-nums ${
-                    isActive ? 'text-sky-400' : 'text-slate-400'
+                    isActive ? 'text-[#F48F78]' : 'text-[#7C5CFA]'
                   }`}
                 >
                   {node.step}
@@ -59,13 +59,11 @@ export function ArchitectureFlow({ nodes }: ArchitectureFlowProps) {
       </div>
 
       {activeNode && (
-        <div className="mt-5 rounded-xl bg-slate-50 border border-slate-200/80 px-5 py-4 flex flex-col gap-1 sm:flex-row sm:items-center sm:justify-between">
-          <div className="max-w-3xl">
-            <p className="font-display text-sm font-bold text-[#0B1120]">
-              {activeNode.step}. {activeNode.label} — {activeNode.sublabel}
-            </p>
-            <p className="mt-1 text-sm leading-relaxed text-slate-600">{activeNode.detail}</p>
-          </div>
+        <div className="mt-5 rounded-xl bg-[#FDF6F2] border border-[#F0E2DA] px-5 py-4">
+          <p className="font-display text-sm font-bold text-[#0D0E11]">
+            {activeNode.step}. {activeNode.label} — {activeNode.sublabel}
+          </p>
+          <p className="mt-1 text-sm leading-relaxed text-[#4B505A]">{activeNode.detail}</p>
         </div>
       )}
     </div>

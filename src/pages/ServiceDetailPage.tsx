@@ -22,13 +22,13 @@ export function ServiceDetailPage() {
     return (
       <section className="mx-auto max-w-3xl px-4 py-24 text-center">
         <SEOHead title="Service Not Found" pathname={`/services/${slug ?? ''}`} />
-        <h1 className="font-display text-3xl font-bold text-[#0B1120]">Service not found</h1>
-        <p className="mt-3 text-slate-600">
+        <h1 className="font-display text-3xl font-bold text-[#0D0E11]">Service not found</h1>
+        <p className="mt-3 text-[#4B505A]">
           The service you are looking for may have moved or does not exist.
         </p>
         <Link
           to="/services"
-          className="mt-6 inline-flex items-center gap-2 rounded-lg bg-[#0B1120] px-5 py-2.5 text-sm font-semibold text-white"
+          className="mt-6 brand-pill-primary inline-flex items-center gap-2 px-6 py-2.5 text-sm font-semibold"
         >
           <ArrowLeft className="h-4 w-4" />
           Back to all services
@@ -62,12 +62,12 @@ export function ServiceDetailPage() {
         schema={serviceSchema}
       />
 
-      {/* Layer 1: Service Visual Banner */}
-      <section className="bg-[#0B1120] text-white">
+      {/* Layer 1: Clean White Editorial Banner */}
+      <section className="bg-white border-b border-slate-100">
         <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-16 lg:px-8">
           <Link
             to="/services"
-            className="inline-flex items-center gap-1.5 text-sm font-medium text-slate-300 hover:text-white transition-colors"
+            className="inline-flex items-center gap-1.5 text-sm font-medium text-[#4B505A] hover:text-[#0D0E11] transition-colors"
           >
             <ArrowLeft className="h-4 w-4" />
             All Services
@@ -75,35 +75,35 @@ export function ServiceDetailPage() {
 
           <div className="mt-6 grid grid-cols-1 gap-10 lg:grid-cols-12 items-stretch">
             <div className="lg:col-span-7 flex flex-col justify-center">
-              <div className="flex items-center gap-3 text-sm text-sky-400 font-medium">
-                <Icon className="h-4 w-4" />
+              <div className="flex items-center gap-2.5 text-xs font-bold uppercase tracking-[0.08em] brand-gradient-kicker">
+                <Icon className="h-4 w-4 text-[#7C5CFA]" />
                 <span>
                   {service.indexLabel}. {service.category}
                 </span>
               </div>
-              <h1 className="mt-3 font-display text-3xl sm:text-5xl font-extrabold tracking-tight leading-tight">
+              <h1 className="mt-3 font-display text-3xl sm:text-5xl font-extrabold tracking-[-0.03em] leading-[1.08] text-[#0D0E11]">
                 {service.title}
               </h1>
-              <p className="mt-4 text-base sm:text-lg leading-relaxed text-slate-300 max-w-2xl">
+              <p className="mt-4 text-base sm:text-lg leading-relaxed text-[#4B505A] max-w-2xl">
                 {service.overview}
               </p>
 
-              <div className="mt-7 flex flex-wrap gap-8 border-t border-white/10 pt-6 text-sm">
+              <div className="mt-7 flex flex-wrap gap-8 border-t border-slate-100 pt-6 text-sm">
                 <div>
-                  <span className="text-slate-400 block text-xs">Starting from</span>
-                  <span className="font-display text-xl font-bold text-white tabular-nums">
+                  <span className="text-slate-500 block text-xs">Starting from</span>
+                  <span className="font-display text-xl font-extrabold text-[#0D0E11] tabular-nums">
                     {service.startingPrice}
                   </span>
                 </div>
                 <div>
-                  <span className="text-slate-400 block text-xs">Typical delivery</span>
-                  <span className="font-display text-xl font-bold text-white tabular-nums">
+                  <span className="text-slate-500 block text-xs">Typical delivery</span>
+                  <span className="font-display text-xl font-extrabold text-[#0D0E11] tabular-nums">
                     {service.deliveryTime}
                   </span>
                 </div>
                 <div>
-                  <span className="text-slate-400 block text-xs">Client proof</span>
-                  <span className="font-display text-xl font-bold text-teal-300 tabular-nums">
+                  <span className="text-slate-500 block text-xs">Client proof</span>
+                  <span className="font-display text-xl font-extrabold text-[#0D9488] tabular-nums">
                     {totalClientsServed > 0
                       ? `${totalClientsServed} shipped`
                       : `${samples.length} sample${samples.length === 1 ? '' : 's'}`}
@@ -114,7 +114,7 @@ export function ServiceDetailPage() {
               <div className="mt-8 flex flex-wrap gap-3">
                 <Link
                   to={buildQuoteUrl(service.slug)}
-                  className="brand-gradient-btn inline-flex items-center justify-center gap-2 rounded-lg px-6 py-3 text-sm font-semibold text-white"
+                  className="brand-pill-primary inline-flex items-center justify-center gap-2 px-7 py-3 text-sm font-semibold"
                 >
                   Request Free Quote
                   <ArrowRight className="h-4 w-4" />
@@ -123,7 +123,7 @@ export function ServiceDetailPage() {
                   href={company.contact.whatsappUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center rounded-lg border border-white/20 bg-white/5 px-5 py-3 text-sm font-semibold text-white hover:bg-white/10 transition-colors"
+                  className="brand-pill-secondary inline-flex items-center justify-center px-6 py-3 text-sm font-semibold"
                 >
                   Ask on WhatsApp
                 </a>
@@ -136,7 +136,6 @@ export function ServiceDetailPage() {
                 alt={service.title}
                 variant={service.mockupVariant}
                 title={service.shortTitle}
-                tone="dark"
                 aspectClass="aspect-[16/11] lg:aspect-auto lg:h-full lg:min-h-[300px]"
               />
             </div>
@@ -144,27 +143,29 @@ export function ServiceDetailPage() {
         </div>
       </section>
 
-      {/* Layer 2: What Can You Build? Use-Case Ideas Grid */}
-      <section className="mx-auto max-w-7xl px-4 py-14 sm:px-6 sm:py-18 lg:px-8">
-        <SectionHeader
-          kicker="What can you build?"
-          title="Perfect if you want to build..."
-          description="Click any business example below to automatically pre-fill your quote inquiry with this service and idea."
-        />
-        <UseCaseIdeasGrid serviceSlug={service.slug} ideas={service.useCaseIdeas} />
+      {/* Layer 2: Use-Case Ideas Grid (Warm Blush) */}
+      <section className="bg-[#FDF6F2] py-14 sm:py-18">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <SectionHeader
+            kicker="What can you build?"
+            title="Perfect if you want to build..."
+            description="Click any business example below to automatically pre-fill your quote inquiry with this service and idea."
+          />
+          <UseCaseIdeasGrid serviceSlug={service.slug} ideas={service.useCaseIdeas} />
+        </div>
       </section>
 
-      {/* What You Get & Tech Stack */}
-      <section className="bg-white border-y border-slate-200/80">
-        <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
+      {/* What You Get & Tech Stack (Pure White) */}
+      <section className="bg-white py-14 sm:py-18">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 gap-10 lg:grid-cols-12">
             <div className="lg:col-span-7">
-              <h2 className="font-display text-2xl sm:text-3xl font-bold tracking-tight text-[#0B1120]">
+              <h2 className="font-display text-2xl sm:text-3xl font-bold tracking-[-0.02em] text-[#0D0E11]">
                 What you receive at handover
               </h2>
               <ul className="mt-5 space-y-3">
                 {service.deliverables.map((item) => (
-                  <li key={item} className="flex items-start gap-3 text-base text-slate-700">
+                  <li key={item} className="flex items-start gap-3 text-base text-[#3F444E]">
                     <CheckCircle2 className="h-5 w-5 text-[#0D9488] shrink-0 mt-0.5" />
                     <span>{item}</span>
                   </li>
@@ -172,16 +173,16 @@ export function ServiceDetailPage() {
               </ul>
             </div>
 
-            <div className="lg:col-span-5 rounded-2xl border border-slate-200 bg-[#F8FAFC] p-6">
-              <h3 className="font-display text-lg font-bold text-[#0B1120]">Core technologies</h3>
-              <p className="mt-2 text-sm text-slate-600">
+            <div className="lg:col-span-5 rounded-[24px] border border-[#EDE4DE] bg-[#FDF6F2] p-6 sm:p-7">
+              <h3 className="font-display text-lg font-bold text-[#0D0E11]">Core technologies</h3>
+              <p className="mt-2 text-sm text-[#4B505A]">
                 Modern, maintainable stack chosen for speed, low hosting cost, and clean ownership.
               </p>
-              <p className="mt-4 text-sm font-medium text-[#0B1120] leading-relaxed">
+              <p className="mt-4 text-sm font-semibold text-[#0D0E11] leading-relaxed">
                 {service.techStack.join(' · ')}
               </p>
-              <div className="mt-6 border-t border-slate-200 pt-5 flex items-center justify-between text-sm">
-                <span className="text-slate-600">Warranty included</span>
+              <div className="mt-6 border-t border-[#E9DCD4] pt-5 flex items-center justify-between text-sm">
+                <span className="text-[#4B505A]">Warranty included</span>
                 <span className="font-semibold text-[#0D9488]">30 days bug-fix care</span>
               </div>
             </div>
@@ -189,25 +190,27 @@ export function ServiceDetailPage() {
         </div>
       </section>
 
-      {/* Layer 3: Derived Work Samples */}
+      {/* Layer 3: Derived Work Samples (Warm Blush) */}
       {samples.length > 0 && (
-        <section className="mx-auto max-w-7xl px-4 py-14 sm:px-6 sm:py-18 lg:px-8">
-          <SectionHeader
-            kicker="UI & demo samples"
-            title="Preview layouts linked to this service"
-            description="Reusable architecture patterns and screen concepts pulled dynamically from our work library."
-          />
-          <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
-            {samples.map((sample) => (
-              <WorkSampleCard key={sample.id} sample={sample} />
-            ))}
+        <section className="bg-[#FDF6F2] py-14 sm:py-18 border-y border-[#F2E7DF]">
+          <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+            <SectionHeader
+              kicker="UI & demo samples"
+              title="Preview layouts linked to this service"
+              description="Reusable architecture patterns and screen concepts pulled dynamically from our work library."
+            />
+            <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
+              {samples.map((sample) => (
+                <WorkSampleCard key={sample.id} sample={sample} />
+              ))}
+            </div>
           </div>
         </section>
       )}
 
-      {/* Layer 4: Real Client Work Proof & Reviews */}
-      <section className="bg-white border-t border-slate-200/80">
-        <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 sm:py-18 lg:px-8">
+      {/* Layer 4: Real Client Work Proof & Reviews (Pure White) */}
+      <section className="bg-white py-14 sm:py-18">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <SectionHeader
             kicker={`Real client proof · ${totalClientsServed} project${totalClientsServed === 1 ? '' : 's'} linked`}
             title={
@@ -232,18 +235,18 @@ export function ServiceDetailPage() {
               ))}
             </div>
           ) : (
-            <div className="rounded-2xl border border-slate-200 bg-[#F8FAFC] p-8 flex flex-col gap-5 sm:flex-row sm:items-center sm:justify-between">
+            <div className="rounded-[28px] dark-cta-surface p-8 sm:p-10 text-white flex flex-col gap-5 sm:flex-row sm:items-center sm:justify-between">
               <div className="max-w-xl">
-                <h3 className="font-display text-xl font-bold text-[#0B1120]">
+                <h3 className="font-display text-2xl font-bold">
                   Start with a free scope walkthrough
                 </h3>
-                <p className="mt-1.5 text-sm text-slate-600">
+                <p className="mt-1.5 text-sm text-slate-300">
                   Share your requirements for {service.shortTitle.toLowerCase()} and we will map the screens, cost, and timeline clearly before you commit.
                 </p>
               </div>
               <Link
                 to={buildQuoteUrl(service.slug)}
-                className="inline-flex items-center justify-center gap-2 rounded-lg bg-[#0B1120] px-5 py-3 text-sm font-semibold text-white hover:bg-[#1E293B] whitespace-nowrap shrink-0"
+                className="inline-flex items-center justify-center gap-2 rounded-full bg-white px-6 py-3 text-sm font-semibold text-[#0D0E11] hover:bg-slate-100 whitespace-nowrap shrink-0"
               >
                 Get estimate
                 <ArrowRight className="h-4 w-4" />

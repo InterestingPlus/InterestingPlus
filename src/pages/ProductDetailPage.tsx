@@ -12,11 +12,11 @@ export function ProductDetailPage() {
     return (
       <section className="mx-auto max-w-3xl px-4 py-24 text-center">
         <SEOHead title="Product Not Found" pathname={`/products/${slug ?? ''}`} />
-        <h1 className="font-display text-3xl font-bold text-[#0B1120]">Product not found</h1>
-        <p className="mt-3 text-slate-600">Browse all in-house products built by INTERESTING Plus.</p>
+        <h1 className="font-display text-3xl font-bold text-[#0D0E11]">Product not found</h1>
+        <p className="mt-3 text-[#4B505A]">Browse all in-house products built by INTERESTING Plus.</p>
         <Link
           to="/products"
-          className="mt-6 inline-flex items-center gap-2 rounded-lg bg-[#0B1120] px-5 py-2.5 text-sm font-semibold text-white"
+          className="mt-6 brand-pill-primary inline-flex items-center gap-2 px-6 py-2.5 text-sm font-semibold"
         >
           <ArrowLeft className="h-4 w-4" />
           Back to Products
@@ -33,11 +33,11 @@ export function ProductDetailPage() {
         pathname={`/products/${product.slug}`}
       />
 
-      <section className="bg-[#0B1120] text-white">
+      <section className="bg-white border-b border-slate-100">
         <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-16 lg:px-8">
           <Link
             to="/products"
-            className="inline-flex items-center gap-1.5 text-sm font-medium text-slate-300 hover:text-white transition-colors"
+            className="inline-flex items-center gap-1.5 text-sm font-medium text-[#4B505A] hover:text-[#0D0E11] transition-colors"
           >
             <ArrowLeft className="h-4 w-4" />
             All Products
@@ -45,13 +45,13 @@ export function ProductDetailPage() {
 
           <div className="mt-6 grid grid-cols-1 gap-10 lg:grid-cols-12 items-stretch">
             <div className="lg:col-span-6 flex flex-col justify-center">
-              <p className="text-sm font-medium text-sky-400">
+              <p className="text-xs font-bold uppercase tracking-[0.08em] brand-gradient-kicker">
                 {product.category} · {product.status}
               </p>
-              <h1 className="mt-2 font-display text-4xl sm:text-5xl font-extrabold tracking-tight">
+              <h1 className="mt-3 font-display text-4xl sm:text-5xl font-extrabold tracking-[-0.03em] text-[#0D0E11]">
                 {product.name}
               </h1>
-              <p className="mt-4 text-base sm:text-lg leading-relaxed text-slate-300">
+              <p className="mt-4 text-base sm:text-lg leading-relaxed text-[#4B505A]">
                 {product.summary}
               </p>
 
@@ -61,7 +61,7 @@ export function ProductDetailPage() {
                     href={product.demoUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="brand-gradient-btn inline-flex items-center gap-2 rounded-lg px-6 py-3 text-sm font-semibold text-white"
+                    className="brand-pill-primary inline-flex items-center gap-2 px-7 py-3 text-sm font-semibold"
                   >
                     {product.demoLabel}
                     <ArrowUpRight className="h-4 w-4" />
@@ -69,7 +69,7 @@ export function ProductDetailPage() {
                 ) : (
                   <Link
                     to={buildQuoteUrl('custom-web-applications', `${product.name} Demo Request`)}
-                    className="brand-gradient-btn inline-flex items-center gap-2 rounded-lg px-6 py-3 text-sm font-semibold text-white"
+                    className="brand-pill-primary inline-flex items-center gap-2 px-7 py-3 text-sm font-semibold"
                   >
                     {product.demoLabel}
                     <ArrowRight className="h-4 w-4" />
@@ -77,7 +77,7 @@ export function ProductDetailPage() {
                 )}
                 <Link
                   to={buildQuoteUrl('custom-web-applications', `Custom version of ${product.name}`)}
-                  className="inline-flex items-center rounded-lg border border-white/20 bg-white/5 px-5 py-3 text-sm font-semibold text-white hover:bg-white/10 transition-colors"
+                  className="brand-pill-secondary inline-flex items-center px-6 py-3 text-sm font-semibold"
                 >
                   Customize for my business
                 </Link>
@@ -90,7 +90,6 @@ export function ProductDetailPage() {
                 alt={product.name}
                 variant={product.mockupVariant}
                 title={product.name}
-                tone="dark"
                 aspectClass="aspect-[16/10] lg:aspect-auto lg:h-full lg:min-h-[290px]"
               />
             </div>
@@ -98,33 +97,37 @@ export function ProductDetailPage() {
         </div>
       </section>
 
-      <section className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
-          {product.features.map((feature) => (
-            <div key={feature.title} className="rounded-2xl border border-slate-200 bg-white p-6">
-              <div className="flex items-start gap-3">
-                <CheckCircle2 className="h-5 w-5 text-[#0D9488] shrink-0 mt-0.5" />
-                <div>
-                  <h2 className="font-display text-lg font-bold text-[#0B1120]">{feature.title}</h2>
-                  <p className="mt-1.5 text-sm leading-relaxed text-slate-600">{feature.description}</p>
+      <section className="bg-[#FDF6F2] py-14 sm:py-18">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
+            {product.features.map((feature) => (
+              <div key={feature.title} className="rounded-[24px] border border-[#EDE4DE] bg-white p-6">
+                <div className="flex items-start gap-3">
+                  <CheckCircle2 className="h-5 w-5 text-[#0D9488] shrink-0 mt-0.5" />
+                  <div>
+                    <h2 className="font-display text-lg font-bold text-[#0D0E11]">{feature.title}</h2>
+                    <p className="mt-1.5 text-sm leading-relaxed text-[#4B505A]">
+                      {feature.description}
+                    </p>
+                  </div>
                 </div>
               </div>
-            </div>
-          ))}
-        </div>
-
-        <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-2">
-          <div className="rounded-2xl border border-slate-200 bg-white p-6">
-            <h3 className="font-display text-lg font-bold text-[#0B1120]">Ideal for</h3>
-            <p className="mt-2.5 text-sm text-slate-700 leading-relaxed">
-              {product.idealFor.join(' · ')}
-            </p>
+            ))}
           </div>
-          <div className="rounded-2xl border border-slate-200 bg-white p-6">
-            <h3 className="font-display text-lg font-bold text-[#0B1120]">Built with</h3>
-            <p className="mt-2.5 text-sm text-slate-700 leading-relaxed">
-              {product.techStack.join(' · ')}
-            </p>
+
+          <div className="mt-8 grid grid-cols-1 gap-6 md:grid-cols-2">
+            <div className="rounded-[24px] border border-[#EDE4DE] bg-white p-6">
+              <h3 className="font-display text-lg font-bold text-[#0D0E11]">Ideal for</h3>
+              <p className="mt-2.5 text-sm text-[#3F444E] leading-relaxed">
+                {product.idealFor.join(' · ')}
+              </p>
+            </div>
+            <div className="rounded-[24px] border border-[#EDE4DE] bg-white p-6">
+              <h3 className="font-display text-lg font-bold text-[#0D0E11]">Built with</h3>
+              <p className="mt-2.5 text-sm text-[#3F444E] leading-relaxed">
+                {product.techStack.join(' · ')}
+              </p>
+            </div>
           </div>
         </div>
       </section>

@@ -1,12 +1,15 @@
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { ArrowRight, Check, MessageCircle } from 'lucide-react';
+import { ArrowRight, Check } from 'lucide-react';
 import { SEOHead } from '../components/common/SEOHead';
 import { SectionHeader } from '../components/common/SectionHeader';
 import { ScrollReveal } from '../components/common/ScrollReveal';
-import { ImageFrame } from '../components/common/ImageFrame';
+import {
+  AutomationPipelineGraphic,
+  BuildSelectorGraphic,
+  CaseStudySnapshotGraphic,
+} from '../components/home/ShowcaseGraphics';
 import { ServiceCard } from '../components/services/ServiceCard';
-import { ClientProofCard } from '../components/work/WorkCard';
 import { ReviewCard } from '../components/work/ReviewCard';
 import { ProductCard } from '../components/products/ProductCard';
 import {
@@ -33,110 +36,57 @@ export function HomePage() {
         pathname="/"
       />
 
-      {/* Hero Section — Deep Slate Accent Surface */}
-      <section className="relative overflow-hidden bg-[#0B1120] text-white">
-        <div
-          className="pointer-events-none absolute -top-24 right-0 h-[460px] w-[460px] rounded-full bg-[#0EA5E9]/15 blur-3xl"
-          aria-hidden="true"
-        />
-        <div
-          className="pointer-events-none absolute bottom-0 left-0 h-[320px] w-[320px] rounded-full bg-[#F43F5E]/10 blur-3xl"
-          aria-hidden="true"
-        />
+      {/* Band 1: Centered Pure White Editorial Hero */}
+      <section className="bg-white pt-16 pb-16 sm:pt-24 sm:pb-20">
+        <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8 text-center">
+          <motion.div
+            initial={{ opacity: 0, y: 16 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.55, ease: [0.16, 1, 0.3, 1] }}
+          >
+            <p className="text-sm sm:text-base font-medium text-[#0D0E11] mb-4">
+              Build. Automate. Scale.
+            </p>
 
-        <div className="relative mx-auto max-w-7xl px-4 py-16 sm:px-6 sm:py-24 lg:px-8">
-          <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:items-stretch">
-            {/* Hero Copy */}
-            <motion.div
-              initial={{ opacity: 0, y: 16 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
-              className="lg:col-span-7 flex flex-col justify-center"
-            >
-              <p className="text-sm font-medium text-sky-400">
-                Full-spectrum software studio · {company.city}, {company.region}
-              </p>
+            <h1 className="font-display text-[2.65rem] sm:text-6xl lg:text-[4.75rem] font-extrabold tracking-[-0.04em] leading-[1.08] text-[#0D0E11]">
+              Custom software.
+              <span className="block brand-gradient-text mt-1 pb-2">One studio ecosystem.</span>
+            </h1>
 
-              <h1 className="mt-4 font-display text-4xl sm:text-5xl lg:text-[3.5rem] font-extrabold tracking-tight leading-[1.08] text-white">
-                Custom software built for{' '}
-                <span className="brand-gradient-text">real business workflows.</span>
-              </h1>
+            <p className="mx-auto mt-6 max-w-2xl text-base sm:text-lg leading-relaxed text-[#4B505A]">
+              Web apps, Android &amp; iOS apps, Windows desktop tools, browser automation, and practical AI integrations — built without bloated templates at transparent milestone pricing.
+            </p>
 
-              <p className="mt-5 text-base sm:text-lg leading-relaxed text-slate-300 max-w-xl">
-                {company.heroSubheadline}
-              </p>
+            <div className="mt-9 flex flex-wrap items-center justify-center gap-3.5">
+              <Link
+                to="/contact"
+                className="brand-pill-primary inline-flex items-center justify-center gap-2 px-7 py-3.5 text-sm font-semibold shadow-sm"
+              >
+                Start a Project
+              </Link>
+              <a
+                href="#pricing"
+                className="brand-pill-secondary inline-flex items-center justify-center gap-2 px-7 py-3.5 text-sm font-semibold"
+              >
+                View Pricing
+              </a>
+            </div>
+          </motion.div>
 
-              <div className="mt-8 flex flex-wrap items-center gap-4">
-                <Link
-                  to="/contact"
-                  className="brand-gradient-btn inline-flex items-center justify-center gap-2 rounded-lg px-6 py-3 text-sm font-semibold text-white shadow-sm transition-all focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-400"
-                >
-                  Start a Project
-                  <ArrowRight className="h-4 w-4" />
-                </Link>
-                <a
-                  href={company.contact.whatsappUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center gap-2 rounded-lg border border-white/20 bg-white/[0.05] px-5 py-3 text-sm font-semibold text-white hover:bg-white/[0.1] transition-colors"
-                >
-                  <MessageCircle className="h-4 w-4 text-teal-400" />
-                  WhatsApp Direct
-                </a>
-              </div>
-
-              <p className="mt-6 text-xs text-slate-400">
-                Milestone payments: {pricingInfo.milestoneNote}
-              </p>
-            </motion.div>
-
-            {/* Hero Focal Visual: Flagship Ecosystem Preview */}
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.55, delay: 0.08, ease: [0.16, 1, 0.3, 1] }}
-              className="lg:col-span-5 flex flex-col"
-            >
-              <div className="flex-1 overflow-hidden rounded-2xl border border-white/15 bg-[#111A2E] shadow-2xl flex flex-col">
-                <div className="flex items-center justify-between border-b border-white/10 px-4 py-3">
-                  <span className="text-xs font-semibold text-slate-200">
-                    Featured Delivery · A.F. Infosys
-                  </span>
-                  <span className="text-xs font-mono text-teal-300 tabular-nums">6-week MVP</span>
-                </div>
-                <div className="flex-1 min-h-[260px] flex">
-                  <ImageFrame
-                    src={flagshipProof?.coverImage}
-                    alt="Unified 4-platform GovTech ecosystem preview"
-                    variant="ecosystem"
-                    title="A.F. Infosys Ecosystem"
-                    framed={false}
-                    aspectClass="h-full w-full"
-                  />
-                </div>
-                <Link
-                  to={`/work/${flagshipProof.slug}`}
-                  className="flex items-center justify-between border-t border-white/10 px-4 py-3 text-xs font-semibold text-sky-300 hover:bg-white/[0.04] transition-colors"
-                >
-                  <span>Inspect 4-platform architecture flow</span>
-                  <ArrowRight className="h-3.5 w-3.5" />
-                </Link>
-              </div>
-            </motion.div>
-          </div>
-        </div>
-
-        {/* Full-Width Trust Metrics Strip */}
-        <div className="border-t border-white/10 bg-white/[0.03]">
-          <div className="mx-auto max-w-7xl px-4 py-6 sm:px-6 lg:px-8">
-            <div className="grid grid-cols-2 gap-6 lg:grid-cols-4">
+          {/* Clean Typographic Trust Strip */}
+          <div className="mt-16 border-t border-slate-100 pt-10">
+            <p className="text-[11px] font-semibold tracking-[0.12em] uppercase text-slate-400 mb-7">
+              Built for growing businesses across Gujarat &amp; India
+            </p>
+            <div className="grid grid-cols-2 gap-6 sm:grid-cols-4">
               {company.metrics.map((item) => (
-                <div key={item.label}>
-                  <div className="font-display text-2xl sm:text-3xl font-extrabold text-white tabular-nums">
+                <div key={item.label} className="text-center">
+                  <div className="font-display text-2xl sm:text-3xl font-extrabold tracking-tight text-[#0D0E11] tabular-nums">
                     {item.value}
                   </div>
-                  <div className="text-sm font-medium text-slate-200 mt-0.5">{item.label}</div>
-                  <div className="text-xs text-slate-400">{item.detail}</div>
+                  <div className="mt-1 text-xs sm:text-sm font-medium text-[#4B505A]">
+                    {item.label}
+                  </div>
                 </div>
               ))}
             </div>
@@ -144,99 +94,208 @@ export function HomePage() {
         </div>
       </section>
 
-      {/* Core Services Preview with Interactive Use-Case Ideas */}
-      <section className="mx-auto max-w-7xl px-4 py-16 sm:px-6 sm:py-22 lg:px-8">
-        <SectionHeader
-          kicker="What we build"
-          title="Pick the exact software your business needs"
-          description="Skip technical jargon. Click any real-world use case below to start a tailored quote, or open a service to see deliverables, samples, and client proof."
-          action={
-            <Link
-              to="/services"
-              className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#0284C7] hover:text-[#0B1120] transition-colors whitespace-nowrap"
-            >
-              Browse all {services.length} services
-              <ArrowRight className="h-4 w-4" />
-            </Link>
-          }
-        />
-
-        <div className="grid grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-3">
-          {featuredServices.map((service, index) => (
-            <ScrollReveal key={service.slug} delay={Math.min(index * 0.04, 0.2)}>
-              <ServiceCard service={service} />
+      {/* Band 2: Alternating Showcase #1 — Pure White (Text Left / Warm Peach Graphic Right) */}
+      <section className="bg-white py-16 sm:py-24 border-t border-slate-100">
+        <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+          <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 items-center">
+            <ScrollReveal className="lg:col-span-6 space-y-5">
+              <p className="text-xs font-bold tracking-[0.09em] uppercase brand-gradient-kicker">
+                Custom Platforms
+              </p>
+              <h2 className="font-display text-3xl sm:text-[2.65rem] font-extrabold tracking-[-0.03em] leading-[1.08] text-[#0D0E11]">
+                Tailored software. Zero template bloat.
+              </h2>
+              <p className="text-base sm:text-[17px] leading-relaxed text-[#4B505A] max-w-lg">
+                Replace scattered spreadsheets and rigid off-the-shelf tools with fast, role-based web portals, mobile apps, and offline Windows software built around your real workflow.
+              </p>
+              <ul className="space-y-2.5 pt-1 text-sm sm:text-[15px] text-[#3F444E]">
+                {[
+                  'Inventory, billing, CRM, payroll & booking systems',
+                  'Android & iOS apps synced with your admin dashboard',
+                  'Offline-first Windows desktop tools for fast counters',
+                  'Milestone payments: 40% kickoff · 30% demo · 30% handover',
+                ].map((point) => (
+                  <li key={point} className="flex items-start gap-2.5">
+                    <span className="text-[#EA7D6C] font-bold shrink-0" aria-hidden="true">→</span>
+                    <span>{point}</span>
+                  </li>
+                ))}
+              </ul>
+              <div className="pt-3">
+                <Link
+                  to="/services"
+                  className="brand-pill-primary inline-flex items-center gap-2 px-6 py-3 text-sm font-semibold"
+                >
+                  Explore All Services
+                </Link>
+              </div>
             </ScrollReveal>
-          ))}
+
+            <ScrollReveal delay={0.08} className="lg:col-span-6">
+              <BuildSelectorGraphic />
+            </ScrollReveal>
+          </div>
         </div>
       </section>
 
-      {/* Flagship Real Client Proof */}
-      <section className="bg-white border-y border-slate-200/80">
-        <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 sm:py-22 lg:px-8">
+      {/* Band 3: Alternating Showcase #2 — Soft Warm Blush (Visual Left / Text Right) */}
+      <section className="bg-[#FDF6F2] py-16 sm:py-24">
+        <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+          <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 items-center">
+            <ScrollReveal className="lg:col-span-6 order-2 lg:order-1">
+              <CaseStudySnapshotGraphic />
+            </ScrollReveal>
+
+            <ScrollReveal delay={0.08} className="lg:col-span-6 order-1 lg:order-2 space-y-5">
+              <p className="text-xs font-bold tracking-[0.09em] uppercase text-[#D95D39]">
+                Real Client Proof · A.F. Infosys
+              </p>
+              <h2 className="font-display text-3xl sm:text-[2.65rem] font-extrabold tracking-[-0.03em] leading-[1.08] text-[#0D0E11]">
+                One backend powering four live platforms.
+              </h2>
+              <p className="text-base sm:text-[17px] leading-relaxed text-[#4B505A] max-w-lg">
+                We unified A.F. Infosys&apos;s entire municipal tax workflow on one cost-optimized Node.js + MongoDB server paired with Google Sheets and Drive storage.
+              </p>
+              <ul className="space-y-2.5 pt-1 text-sm sm:text-[15px] text-[#3F444E]">
+                {[
+                  'Admin CRM with 5-head tax valuation & surveyor payroll',
+                  'React Native Android app for field property surveys',
+                  'Chrome auto data-entry extension for Gram Suvidha',
+                  'Print-ready A4 village property tax billing portal',
+                ].map((point) => (
+                  <li key={point} className="flex items-start gap-2.5">
+                    <span className="text-[#EA7D6C] font-bold shrink-0" aria-hidden="true">→</span>
+                    <span>{point}</span>
+                  </li>
+                ))}
+              </ul>
+              <div className="pt-3 flex flex-wrap gap-3">
+                <Link
+                  to={`/work/${flagshipProof.slug}`}
+                  className="brand-pill-primary inline-flex items-center gap-2 px-6 py-3 text-sm font-semibold"
+                >
+                  See Case Study
+                </Link>
+              </div>
+            </ScrollReveal>
+          </div>
+        </div>
+      </section>
+
+      {/* Band 4: Alternating Showcase #3 — Pure White (Text Left / Interactive Pipeline Right) */}
+      <section className="bg-white py-16 sm:py-24">
+        <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+          <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 items-center">
+            <ScrollReveal className="lg:col-span-6 space-y-5">
+              <p className="text-xs font-bold tracking-[0.09em] uppercase text-[#7C3AED]">
+                Automation &amp; AI
+              </p>
+              <h2 className="font-display text-3xl sm:text-[2.65rem] font-extrabold tracking-[-0.03em] leading-[1.08] text-[#0D0E11]">
+                Automate every process. Connect every system.
+              </h2>
+              <p className="text-base sm:text-[17px] leading-relaxed text-[#4B505A] max-w-lg">
+                Cut repetitive manual data entry with custom Chrome extensions, WhatsApp bill dispatch, Google Sheets auto-sync, and practical AI assistants grounded on your business data.
+              </p>
+              <ul className="space-y-2.5 pt-1 text-sm sm:text-[15px] text-[#3F444E]">
+                {[
+                  'Auto-fill government & business portals from your server',
+                  'Send PDF bills, reminders & alerts via WhatsApp API',
+                  'Extract structured data from scanned PDFs & invoices',
+                  'Add 24/7 website inquiry assistants with WhatsApp handoff',
+                ].map((point) => (
+                  <li key={point} className="flex items-start gap-2.5">
+                    <span className="text-[#EA7D6C] font-bold shrink-0" aria-hidden="true">→</span>
+                    <span>{point}</span>
+                  </li>
+                ))}
+              </ul>
+              <div className="pt-3">
+                <Link
+                  to="/services/browser-extensions-automation"
+                  className="brand-pill-primary inline-flex items-center gap-2 px-6 py-3 text-sm font-semibold"
+                >
+                  Explore Automation
+                </Link>
+              </div>
+            </ScrollReveal>
+
+            <ScrollReveal delay={0.08} className="lg:col-span-6">
+              <AutomationPipelineGraphic />
+            </ScrollReveal>
+          </div>
+        </div>
+      </section>
+
+      {/* Band 5: Services Directory Preview with Interactive Use-Case Buttons */}
+      <section className="bg-[#FDF6F2] py-16 sm:py-22 border-y border-[#F2E7DF]">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <SectionHeader
-            kicker="Real client proof"
-            title="One shared backend powering four live platforms"
-            description="See how we turned manual spreadsheets and repetitive portal typing into an integrated digital ecosystem shipped on time and scaled over 18 months."
+            kicker="What can you build?"
+            title="Pick the exact service for your workflow"
+            description="Click any business example below to pre-fill your free quote brief, or explore a service to view deliverables, UI samples, and client proof."
             action={
               <Link
-                to="/work"
-                className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#0284C7] hover:text-[#0B1120] transition-colors whitespace-nowrap"
+                to="/services"
+                className="brand-pill-secondary inline-flex items-center gap-1.5 px-5 py-2.5 text-sm font-semibold whitespace-nowrap"
               >
-                View work hub
+                All {services.length} services
                 <ArrowRight className="h-4 w-4" />
               </Link>
             }
           />
 
-          <div className="space-y-6">
-            {flagshipProof && (
-              <ScrollReveal>
-                <ClientProofCard proof={flagshipProof} />
+          <div className="grid grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-3">
+            {featuredServices.map((service, index) => (
+              <ScrollReveal key={service.slug} delay={Math.min(index * 0.04, 0.2)}>
+                <ServiceCard service={service} />
               </ScrollReveal>
-            )}
-            {flagshipProof?.review && (
-              <ScrollReveal delay={0.08}>
-                <ReviewCard review={flagshipProof.review} />
-              </ScrollReveal>
-            )}
+            ))}
           </div>
         </div>
       </section>
 
-      {/* In-House Products */}
-      <section className="mx-auto max-w-7xl px-4 py-16 sm:px-6 sm:py-22 lg:px-8">
-        <SectionHeader
-          kicker="Built in-house"
-          title="Products we engineer and maintain ourselves"
-          description="Beyond client systems, we build practical software products tailored for everyday professionals and local businesses."
-          action={
-            <Link
-              to="/products"
-              className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#0284C7] hover:text-[#0B1120] transition-colors whitespace-nowrap"
-            >
-              All products
-              <ArrowRight className="h-4 w-4" />
-            </Link>
-          }
-        />
+      {/* Band 6: In-House Products & Client Review */}
+      <section className="bg-white py-16 sm:py-22">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 space-y-16">
+          <div>
+            <SectionHeader
+              kicker="Built in-house"
+              title="Products we engineer and maintain ourselves"
+              description="Practical software products created by our studio for professionals and local businesses."
+              action={
+                <Link
+                  to="/products"
+                  className="brand-pill-secondary inline-flex items-center gap-1.5 px-5 py-2.5 text-sm font-semibold whitespace-nowrap"
+                >
+                  All products
+                  <ArrowRight className="h-4 w-4" />
+                </Link>
+              }
+            />
+            <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
+              {products.map((product, index) => (
+                <ScrollReveal key={product.slug} delay={index * 0.06}>
+                  <ProductCard product={product} />
+                </ScrollReveal>
+              ))}
+            </div>
+          </div>
 
-        <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
-          {products.map((product, index) => (
-            <ScrollReveal key={product.slug} delay={index * 0.06}>
-              <ProductCard product={product} />
+          {flagshipProof?.review && (
+            <ScrollReveal>
+              <ReviewCard review={flagshipProof.review} />
             </ScrollReveal>
-          ))}
+          )}
         </div>
       </section>
 
-      {/* Visual Onboarding Process & Policies */}
-      <section className="bg-[#0B1120] text-white">
-        <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 sm:py-22 lg:px-8">
+      {/* Band 7: Clear Onboarding Timeline & Policies (Soft Warm Blush) */}
+      <section className="bg-[#FDF6F2] py-16 sm:py-22 border-y border-[#F2E7DF]">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <SectionHeader
-            tone="dark"
             kicker="Clear onboarding"
             title="Zero guesswork from first call to final handover"
-            description="You see working screens every single week and know the exact scope, revision rules, and post-delivery support upfront."
+            description="Weekly live staging links, transparent revision rounds, and 30 days of complimentary bug-fix warranty after launch."
           />
 
           <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-5">
@@ -244,33 +303,41 @@ export function HomePage() {
               const Icon = getIconByName(step.icon);
               return (
                 <ScrollReveal key={step.number} delay={index * 0.04}>
-                  <div className="h-full rounded-xl border border-white/10 bg-white/[0.04] p-5">
+                  <div className="h-full rounded-2xl border border-[#EDE4DE] bg-white p-5">
                     <div className="flex items-center justify-between">
-                      <Icon className="h-5 w-5 text-sky-400" />
-                      <span className="font-mono text-xs text-slate-400 tabular-nums">{step.number}</span>
+                      <Icon className="h-5 w-5 text-[#7C5CFA]" />
+                      <span className="font-mono text-xs text-slate-400 tabular-nums">
+                        {step.number}
+                      </span>
                     </div>
-                    <h3 className="mt-4 font-display text-base font-bold text-white">{step.title}</h3>
-                    <p className="mt-2 text-sm leading-relaxed text-slate-300">{step.summary}</p>
+                    <h3 className="mt-4 font-display text-base font-bold text-[#0D0E11]">
+                      {step.title}
+                    </h3>
+                    <p className="mt-2 text-sm leading-relaxed text-[#4B505A]">{step.summary}</p>
                   </div>
                 </ScrollReveal>
               );
             })}
           </div>
 
-          <div className="mt-8 grid grid-cols-1 gap-4 md:grid-cols-3">
+          <div className="mt-6 grid grid-cols-1 gap-4 md:grid-cols-3">
             {processPolicies.map((policy) => {
               const Icon = getIconByName(policy.icon);
               return (
                 <div
                   key={policy.title}
-                  className="rounded-xl border border-white/10 bg-[#111A2E] p-6"
+                  className="rounded-2xl border border-[#EDE4DE] bg-white p-6"
                 >
                   <div className="flex items-center gap-2.5">
-                    <Icon className="h-4 w-4 text-teal-400" />
-                    <h3 className="font-display text-base font-bold text-white">{policy.title}</h3>
+                    <Icon className="h-4 w-4 text-[#EA7D6C]" />
+                    <h3 className="font-display text-base font-bold text-[#0D0E11]">
+                      {policy.title}
+                    </h3>
                   </div>
-                  <p className="mt-2 text-sm font-medium text-sky-300">{policy.highlight}</p>
-                  <p className="mt-2 text-sm leading-relaxed text-slate-300">{policy.description}</p>
+                  <p className="mt-2 text-sm font-semibold text-[#6D28D9]">{policy.highlight}</p>
+                  <p className="mt-2 text-sm leading-relaxed text-[#4B505A]">
+                    {policy.description}
+                  </p>
                 </div>
               );
             })}
@@ -278,98 +345,103 @@ export function HomePage() {
         </div>
       </section>
 
-      {/* Transparent Affordable Pricing */}
-      <section className="mx-auto max-w-7xl px-4 py-16 sm:px-6 sm:py-22 lg:px-8">
-        <SectionHeader
-          kicker="Transparent starting tiers"
-          title="Startup-friendly pricing with milestone protection"
-          description={pricingInfo.milestoneNote}
-        />
+      {/* Band 8: Transparent Starting Pricing (Pure White) */}
+      <section id="pricing" className="bg-white py-16 sm:py-22">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <SectionHeader
+            kicker="Transparent starting tiers"
+            title="Startup-friendly pricing with milestone protection"
+            description={pricingInfo.milestoneNote}
+          />
 
-        <div className="grid grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-3">
-          {pricingInfo.tiers.map((tier) => (
-            <article
-              key={tier.id}
-              className={`flex flex-col rounded-2xl border p-6 transition-all ${
-                tier.featured
-                  ? 'border-[#0EA5E9] bg-[#0B1120] text-white shadow-lg'
-                  : 'border-slate-200 bg-white text-[#0B1120]'
-              }`}
-            >
-              <p className={`text-xs font-medium ${tier.featured ? 'text-sky-400' : 'text-slate-500'}`}>
-                {tier.timeline} · {tier.unit}
-              </p>
-              <h3 className="mt-1.5 font-display text-xl font-bold tracking-tight">{tier.name}</h3>
-              <div className="mt-3 font-display text-3xl font-extrabold tabular-nums">
-                {tier.price}
-              </div>
-              <p
-                className={`mt-2.5 text-sm leading-relaxed ${
-                  tier.featured ? 'text-slate-300' : 'text-slate-600'
+          <div className="grid grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-3">
+            {pricingInfo.tiers.map((tier) => (
+              <article
+                key={tier.id}
+                className={`flex flex-col rounded-[24px] border p-6 transition-all ${
+                  tier.featured
+                    ? 'border-[#0D0E11] bg-[#0C1829] text-white shadow-xl'
+                    : 'border-[#EDE4DE] bg-white text-[#0D0E11]'
                 }`}
               >
-                {tier.bestFor}
-              </p>
-
-              <ul className="mt-5 space-y-2.5 border-t border-current/10 pt-5 text-sm">
-                {tier.includes.map((item) => (
-                  <li key={item} className="flex items-start gap-2.5">
-                    <Check
-                      className={`h-4 w-4 shrink-0 mt-0.5 ${
-                        tier.featured ? 'text-teal-400' : 'text-[#0D9488]'
-                      }`}
-                    />
-                    <span className={tier.featured ? 'text-slate-200' : 'text-slate-700'}>
-                      {item}
-                    </span>
-                  </li>
-                ))}
-              </ul>
-
-              <div className="mt-auto pt-6">
-                <Link
-                  to={buildQuoteUrl(tier.serviceSlug, tier.name)}
-                  className={`inline-flex w-full items-center justify-center gap-1.5 rounded-lg px-4 py-2.5 text-sm font-semibold transition-colors ${
-                    tier.featured
-                      ? 'brand-gradient-btn text-white'
-                      : 'bg-slate-100 text-[#0B1120] hover:bg-[#0B1120] hover:text-white'
+                <p
+                  className={`text-xs font-semibold ${
+                    tier.featured ? 'text-[#F48F78]' : 'text-[#7C5CFA]'
                   }`}
                 >
-                  Request this estimate
-                  <ArrowRight className="h-4 w-4" />
-                </Link>
-              </div>
-            </article>
-          ))}
-        </div>
+                  {tier.timeline} · {tier.unit}
+                </p>
+                <h3 className="mt-1.5 font-display text-xl font-bold tracking-tight">
+                  {tier.name}
+                </h3>
+                <div className="mt-3 font-display text-3xl font-extrabold tabular-nums">
+                  {tier.price}
+                </div>
+                <p
+                  className={`mt-2.5 text-sm leading-relaxed ${
+                    tier.featured ? 'text-slate-300' : 'text-[#4B505A]'
+                  }`}
+                >
+                  {tier.bestFor}
+                </p>
 
-        <p className="mt-6 text-xs text-slate-500 max-w-3xl">{pricingInfo.disclaimer}</p>
+                <ul className="mt-5 space-y-2.5 border-t border-current/10 pt-5 text-sm">
+                  {tier.includes.map((item) => (
+                    <li key={item} className="flex items-start gap-2.5">
+                      <Check
+                        className={`h-4 w-4 shrink-0 mt-0.5 ${
+                          tier.featured ? 'text-[#B48CF6]' : 'text-[#0D9488]'
+                        }`}
+                      />
+                      <span className={tier.featured ? 'text-slate-200' : 'text-[#3F444E]'}>
+                        {item}
+                      </span>
+                    </li>
+                  ))}
+                </ul>
+
+                <div className="mt-auto pt-6">
+                  <Link
+                    to={buildQuoteUrl(tier.serviceSlug, tier.name)}
+                    className={`inline-flex w-full items-center justify-center gap-1.5 rounded-full px-5 py-2.5 text-sm font-semibold transition-colors ${
+                      tier.featured
+                        ? 'bg-white text-[#0D0E11] hover:bg-slate-100'
+                        : 'bg-[#0D0E11] text-white hover:bg-[#23262E]'
+                    }`}
+                  >
+                    Request this estimate
+                    <ArrowRight className="h-4 w-4" />
+                  </Link>
+                </div>
+              </article>
+            ))}
+          </div>
+
+          <p className="mt-6 text-xs text-slate-500 max-w-3xl">{pricingInfo.disclaimer}</p>
+        </div>
       </section>
 
-      {/* Final CTA */}
-      <section className="mx-auto max-w-7xl px-4 pb-20 sm:px-6 lg:px-8">
-        <div className="rounded-3xl bg-gradient-to-br from-[#0B1120] via-[#111D35] to-[#0C2E3A] p-8 sm:p-12 lg:p-14 text-white flex flex-col gap-8 lg:flex-row lg:items-center lg:justify-between">
-          <div className="max-w-xl">
-            <h2 className="font-display text-3xl sm:text-4xl font-bold tracking-tight">
-              Have a workflow you want to automate or launch?
-            </h2>
-            <p className="mt-3 text-base text-slate-300 leading-relaxed">
-              Send a quick summary and receive a realistic timeline, milestone breakdown, and honest starting estimate — no pressure and no jargon.
-            </p>
-          </div>
-          <div className="flex flex-wrap items-center gap-3 shrink-0">
+      {/* Band 9: Signature Rounded Deep Navy CTA Card */}
+      <section className="bg-white px-4 pb-20 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-6xl dark-cta-surface rounded-[28px] px-6 py-16 sm:px-12 sm:py-20 text-center text-white shadow-sm">
+          <h2 className="font-display text-3xl sm:text-5xl font-extrabold tracking-[-0.03em]">
+            See what we can build together
+          </h2>
+          <p className="mx-auto mt-4 max-w-xl text-base sm:text-lg text-slate-300 leading-relaxed">
+            Share your workflow and get a realistic timeline, milestone breakdown, and honest starting estimate — no pressure and no jargon.
+          </p>
+          <div className="mt-8 flex flex-wrap items-center justify-center gap-3.5">
             <Link
               to="/contact"
-              className="brand-gradient-btn inline-flex items-center justify-center gap-2 rounded-lg px-6 py-3 text-sm font-semibold text-white"
+              className="inline-flex items-center justify-center rounded-full bg-white px-7 py-3 text-sm font-semibold text-[#0D0E11] hover:bg-slate-100 transition-colors"
             >
-              Request Free Quote
-              <ArrowRight className="h-4 w-4" />
+              Get a Free Quote
             </Link>
             <a
               href={company.contact.whatsappUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-2 rounded-lg border border-white/25 bg-white/5 px-5 py-3 text-sm font-semibold text-white hover:bg-white/10 transition-colors"
+              className="inline-flex items-center justify-center rounded-full border border-white/25 bg-white/[0.06] px-7 py-3 text-sm font-semibold text-white hover:bg-white/[0.12] transition-colors"
             >
               WhatsApp {company.contact.phoneDisplay}
             </a>

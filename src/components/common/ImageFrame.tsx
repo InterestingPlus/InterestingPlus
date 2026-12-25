@@ -13,10 +13,6 @@ interface ImageFrameProps {
   className?: string;
 }
 
-/**
- * Image-ready container that renders a real screenshot/photo when supplied in JSON
- * and gracefully falls back to a bespoke MockupCanvas preview when empty or unreachable.
- */
 export function ImageFrame({
   src,
   alt,
@@ -32,13 +28,11 @@ export function ImageFrame({
   const frameClasses = !framed
     ? 'rounded-none border-0'
     : tone === 'dark'
-      ? 'rounded-xl border border-white/15 bg-[#111A2E]'
-      : 'rounded-xl border border-slate-200 bg-slate-100';
+      ? 'rounded-2xl border border-white/15 bg-[#0C1829]'
+      : 'rounded-2xl border border-[#EDE4DE] bg-[#FDF6F2]';
 
   return (
-    <div
-      className={`relative w-full overflow-hidden ${frameClasses} ${aspectClass} ${className}`}
-    >
+    <div className={`relative w-full overflow-hidden ${frameClasses} ${aspectClass} ${className}`}>
       {showImage ? (
         <img
           src={src}

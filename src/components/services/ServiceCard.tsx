@@ -13,7 +13,6 @@ export function ServiceCard({ service, highlightQuery = '' }: ServiceCardProps) 
   const Icon = getIconByName(service.icon);
   const query = highlightQuery.trim().toLowerCase();
 
-  // Prioritize matching use-case ideas first when user searches
   const orderedIdeas = query
     ? [...service.useCaseIdeas].sort((a, b) => {
         const aMatch = `${a.label} ${a.summary}`.toLowerCase().includes(query) ? 1 : 0;
@@ -26,34 +25,34 @@ export function ServiceCard({ service, highlightQuery = '' }: ServiceCardProps) 
   const extraCount = service.useCaseIdeas.length - visibleIdeas.length;
 
   return (
-    <article className="group flex flex-col rounded-2xl border border-slate-200 bg-white p-6 transition-all duration-200 hover:border-[#0EA5E9]/50 hover:shadow-md">
+    <article className="group flex flex-col rounded-2xl border border-[#EDE4DE] bg-white p-6 transition-all duration-200 hover:border-[#7C5CFA]/40 hover:shadow-[0_12px_32px_rgba(13,14,17,0.06)]">
       <div className="flex items-start justify-between gap-4">
-        <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-slate-100 text-[#0B1120] transition-colors group-hover:bg-sky-50 group-hover:text-[#0284C7]">
+        <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-[#FDF6F2] text-[#0D0E11] transition-colors group-hover:bg-[#F3EEFF] group-hover:text-[#6D28D9]">
           <Icon className="h-5 w-5" />
         </div>
         <span className="font-mono text-xs text-slate-400 tabular-nums">{service.indexLabel}</span>
       </div>
 
-      <p className="mt-4 text-xs font-medium text-slate-500">
-        {service.category} · <span className="tabular-nums">{service.deliveryTime}</span>
+      <p className="mt-4 text-xs font-medium text-[#7C5CFA]">
+        {service.category} · <span className="text-slate-500 tabular-nums">{service.deliveryTime}</span>
       </p>
 
-      <h3 className="mt-1.5 font-display text-lg font-bold tracking-tight text-[#0B1120] leading-snug">
+      <h3 className="mt-1.5 font-display text-lg font-bold tracking-[-0.02em] text-[#0D0E11] leading-snug">
         <Link
           to={`/services/${service.slug}`}
-          className="hover:text-[#0284C7] transition-colors focus-visible:outline-2 focus-visible:outline-[#0EA5E9] rounded"
+          className="hover:text-[#6D28D9] transition-colors focus-visible:outline-2 focus-visible:outline-[#7C5CFA] rounded"
         >
           {service.shortTitle}
         </Link>
       </h3>
 
-      <p className="mt-2 text-sm leading-relaxed text-slate-600 line-clamp-2">
+      <p className="mt-2 text-sm leading-relaxed text-[#4B505A] line-clamp-2">
         {service.shortTagline}
       </p>
 
       {/* Interactive Use-Case Buttons */}
       <div className="mt-5 border-t border-slate-100 pt-4">
-        <p className="text-xs font-semibold text-slate-700 mb-2.5">What you can build</p>
+        <p className="text-xs font-semibold text-[#0D0E11] mb-2.5">What you can build</p>
         <div className="flex flex-wrap gap-1.5">
           {visibleIdeas.map((idea) => {
             const isMatched = query && idea.label.toLowerCase().includes(query);
@@ -61,10 +60,10 @@ export function ServiceCard({ service, highlightQuery = '' }: ServiceCardProps) 
               <Link
                 key={idea.label}
                 to={buildQuoteUrl(service.slug, idea.label)}
-                className={`rounded-md px-2.5 py-1 text-xs font-medium transition-colors ${
+                className={`rounded-full px-2.5 py-1 text-xs font-medium transition-colors ${
                   isMatched
-                    ? 'bg-sky-100 text-[#0369A1]'
-                    : 'bg-slate-100 text-slate-700 hover:bg-sky-50 hover:text-[#0284C7]'
+                    ? 'bg-[#EFEAFF] text-[#5B21B6]'
+                    : 'bg-[#FAF6F4] text-[#3F444E] hover:bg-[#EFEAFF] hover:text-[#5B21B6]'
                 }`}
               >
                 {idea.label}
@@ -74,7 +73,7 @@ export function ServiceCard({ service, highlightQuery = '' }: ServiceCardProps) 
           {extraCount > 0 && (
             <Link
               to={`/services/${service.slug}`}
-              className="px-2 py-1 text-xs font-medium text-slate-500 hover:text-[#0284C7]"
+              className="px-2 py-1 text-xs font-medium text-slate-500 hover:text-[#6D28D9]"
             >
               +{extraCount} more
             </Link>
@@ -82,16 +81,16 @@ export function ServiceCard({ service, highlightQuery = '' }: ServiceCardProps) 
         </div>
       </div>
 
-      <div className="mt-auto pt-5 flex items-center justify-between border-t border-slate-100 mt-5">
+      <div className="mt-auto pt-5 flex items-center justify-between border-t border-slate-100">
         <div className="text-sm">
           <span className="text-slate-500 text-xs block">Starting from</span>
-          <span className="font-display font-bold text-[#0B1120] tabular-nums">
+          <span className="font-display font-bold text-[#0D0E11] tabular-nums">
             {service.startingPrice}
           </span>
         </div>
         <Link
           to={`/services/${service.slug}`}
-          className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#0284C7] hover:text-[#0B1120] transition-colors whitespace-nowrap"
+          className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#0D0E11] hover:text-[#6D28D9] transition-colors whitespace-nowrap"
         >
           View details
           <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />

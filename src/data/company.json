@@ -15,7 +15,7 @@
   "contact": {
     "phoneDisplay": "+91 72018 40095",
     "phoneRaw": "+917201840095",
-    "email": "jatin@interestingplus.qzz.io",
+    "email": "contact@interestingplus.qzz.io",
     "whatsappUrl": "https://wa.me/917201840095",
     "whatsappNumber": "917201840095",
     "responseTime": "Usually responds within 2 business hours",
@@ -25,7 +25,7 @@
   "socials": [
     { "label": "Founder Portfolio", "url": "https://jatinporiya.netlify.app" },
     { "label": "WhatsApp Direct", "url": "https://wa.me/917201840095" },
-    { "label": "Email Studio", "url": "mailto:jatin@interestingplus.qzz.io" }
+    { "label": "Email Studio", "url": "mailto:contact@interestingplus.qzz.io" }
   ],
   "metrics": [
     { "value": "9", "label": "Core engineering services", "detail": "Web to Desktop & AI" },

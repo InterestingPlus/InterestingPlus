@@ -31,70 +31,75 @@ export function AboutPage() {
         schema={personSchema}
       />
 
-      <section className="bg-[#0B1120] text-white py-14 sm:py-18">
+      <section className="bg-white border-b border-slate-100 py-14 sm:py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <p className="text-sm font-medium text-sky-400">About {company.name}</p>
-          <h1 className="mt-2 font-display text-3xl sm:text-5xl font-extrabold tracking-tight max-w-3xl">
-            Agency-grade engineering without agency bloat
+          <p className="text-xs font-bold tracking-[0.09em] uppercase brand-gradient-kicker">
+            About {company.name}
+          </p>
+          <h1 className="mt-3 font-display text-3xl sm:text-5xl font-extrabold tracking-[-0.03em] text-[#0D0E11] max-w-3xl leading-[1.08]">
+            Agency-grade engineering{' '}
+            <span className="brand-gradient-text">without agency bloat</span>
           </h1>
-          <p className="mt-4 text-base sm:text-lg text-slate-300 max-w-2xl leading-relaxed">
+          <p className="mt-4 text-base sm:text-lg text-[#4B505A] max-w-2xl leading-relaxed">
             {company.positioning}
           </p>
         </div>
       </section>
 
-      {/* Our Moat */}
-      <section className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
-        <SectionHeader
-          kicker="Why businesses work with us"
-          title="Built to stay fast, understandable, and affordable"
-        />
-        <div className="grid grid-cols-1 gap-5 md:grid-cols-2">
-          {company.moatHighlights.map((item, idx) => (
-            <div key={item.title} className="rounded-2xl border border-slate-200 bg-white p-6">
-              <p className="font-mono text-xs text-slate-400 tabular-nums">0{idx + 1}</p>
-              <h2 className="mt-2 font-display text-xl font-bold text-[#0B1120]">{item.title}</h2>
-              <p className="mt-2 text-sm sm:text-base leading-relaxed text-slate-600">
-                {item.description}
-              </p>
-            </div>
-          ))}
-        </div>
-      </section>
-
-      {/* Dynamic Team Grid from team.json */}
-      <section className="bg-white border-y border-slate-200/80">
-        <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
+      <section className="bg-[#FDF6F2] py-14 sm:py-18 border-b border-[#F2E7DF]">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <SectionHeader
-            kicker="Leadership & engineering"
-            title="Meet the team behind your product"
-            description={`Currently led directly from ${company.location} — structured so new engineers and specialists slot in cleanly as projects grow.`}
+            kicker="Why businesses work with us"
+            title="Built to stay fast, understandable, and affordable"
           />
-          <div className="space-y-6">
-            {teamMembers.map((member) => (
-              <TeamMemberCard key={member.id} member={member} />
+          <div className="grid grid-cols-1 gap-5 md:grid-cols-2">
+            {company.moatHighlights.map((item, idx) => (
+              <div key={item.title} className="rounded-[24px] border border-[#EDE4DE] bg-white p-6 sm:p-7">
+                <p className="font-mono text-xs font-semibold text-[#7C5CFA] tabular-nums">
+                  0{idx + 1}
+                </p>
+                <h2 className="mt-2 font-display text-xl font-bold text-[#0D0E11]">{item.title}</h2>
+                <p className="mt-2 text-sm sm:text-base leading-relaxed text-[#4B505A]">
+                  {item.description}
+                </p>
+              </div>
             ))}
           </div>
         </div>
       </section>
 
-      <section className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
-        <div className="rounded-2xl bg-[#0B1120] p-8 sm:p-10 text-white flex flex-col gap-6 sm:flex-row sm:items-center sm:justify-between">
+      <section className="bg-white py-14 sm:py-18">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 space-y-12">
           <div>
-            <h2 className="font-display text-2xl sm:text-3xl font-bold">
-              Ready to speak directly with engineering?
-            </h2>
-            <p className="mt-1.5 text-sm sm:text-base text-slate-300">
-              No sales scripts. Get an honest plan for your app, portal, or automation.
-            </p>
+            <SectionHeader
+              kicker="Leadership & engineering"
+              title="Meet the team behind your product"
+              description={`Currently led directly from ${company.location} — structured so new engineers and specialists slot in cleanly as projects grow.`}
+            />
+            <div className="space-y-6">
+              {teamMembers.map((member) => (
+                <TeamMemberCard key={member.id} member={member} />
+              ))}
+            </div>
           </div>
-          <Link
-            to="/contact"
-            className="brand-gradient-btn inline-flex items-center justify-center gap-2 rounded-lg px-6 py-3 text-sm font-semibold text-white whitespace-nowrap shrink-0"
-          >
-            Start a Conversation
-            <ArrowRight className="h-4 w-4" />
-          </Link>
+
+          <div className="rounded-[28px] dark-cta-surface p-8 sm:p-12 text-white flex flex-col gap-6 sm:flex-row sm:items-center sm:justify-between">
+            <div>
+              <h2 className="font-display text-2xl sm:text-3xl font-bold">
+                Ready to speak directly with engineering?
+              </h2>
+              <p className="mt-1.5 text-sm sm:text-base text-slate-300">
+                No sales scripts. Get an honest plan for your app, portal, or automation.
+              </p>
+            </div>
+            <Link
+              to="/contact"
+              className="inline-flex items-center justify-center gap-2 rounded-full bg-white px-7 py-3 text-sm font-semibold text-[#0D0E11] hover:bg-slate-100 whitespace-nowrap shrink-0"
+            >
+              Start a Conversation
+              <ArrowRight className="h-4 w-4" />
+            </Link>
+          </div>
         </div>
       </section>
     </>

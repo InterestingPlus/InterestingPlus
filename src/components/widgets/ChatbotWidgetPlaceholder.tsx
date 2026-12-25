@@ -5,9 +5,8 @@ import { ArrowRight, Compass, MessageCircle, PhoneCall, X } from 'lucide-react';
 import { company } from '../../utils/dataHelpers';
 
 /**
- * Modular floating quick-action assistant mount point.
- * Currently renders direct actions (WhatsApp, Quote Form, Services).
- * Future AI/LLM chat endpoint can be wired into this drawer without changing page layouts.
+ * Modular floating quick-action assistant mount point styled to match the reference
+ * sleek black floating action pill. Ready for future AI/LLM chat API integration.
  */
 export function ChatbotWidgetPlaceholder() {
   const [open, setOpen] = useState(false);
@@ -27,9 +26,9 @@ export function ChatbotWidgetPlaceholder() {
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: 10, scale: 0.96 }}
             transition={{ duration: 0.2, ease: [0.16, 1, 0.3, 1] }}
-            className="w-[300px] sm:w-[320px] rounded-2xl border border-slate-200 bg-white shadow-xl overflow-hidden"
+            className="w-[300px] sm:w-[320px] rounded-2xl border border-[#EFE4DD] bg-white shadow-2xl overflow-hidden"
           >
-            <div className="bg-[#0B1120] px-4 py-3.5 text-white flex items-center justify-between">
+            <div className="bg-[#0C1829] px-4 py-3.5 text-white flex items-center justify-between">
               <div>
                 <h2 className="font-display text-sm font-bold">Quick Project Help</h2>
                 <p className="text-xs text-slate-300 mt-0.5">{company.contact.responseTime}</p>
@@ -38,7 +37,7 @@ export function ChatbotWidgetPlaceholder() {
                 type="button"
                 onClick={() => setOpen(false)}
                 aria-label="Close quick help menu"
-                className="rounded-md p-1 text-slate-300 hover:bg-white/10 hover:text-white transition-colors"
+                className="rounded-full p-1 text-slate-300 hover:bg-white/10 hover:text-white transition-colors"
               >
                 <X className="h-4 w-4" />
               </button>
@@ -49,14 +48,14 @@ export function ChatbotWidgetPlaceholder() {
                 href={company.contact.whatsappUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center justify-between rounded-xl border border-slate-200 p-3 text-left transition-colors hover:border-[#0D9488] hover:bg-teal-50/50"
+                className="flex items-center justify-between rounded-xl border border-slate-200 p-3 text-left transition-colors hover:border-[#7C5CFA]/50 hover:bg-[#FDF6F2]"
               >
                 <div className="flex items-center gap-3">
-                  <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-teal-50 text-[#0D9488]">
+                  <div className="flex h-9 w-9 items-center justify-center rounded-full bg-[#FDF6F2] text-[#0D0E11]">
                     <MessageCircle className="h-4 w-4" />
                   </div>
                   <div>
-                    <div className="text-sm font-semibold text-[#0B1120]">WhatsApp Direct</div>
+                    <div className="text-sm font-semibold text-[#0D0E11]">WhatsApp Direct</div>
                     <div className="text-xs text-slate-500">Fastest way to share your idea</div>
                   </div>
                 </div>
@@ -66,14 +65,14 @@ export function ChatbotWidgetPlaceholder() {
               <Link
                 to="/contact"
                 onClick={() => setOpen(false)}
-                className="flex items-center justify-between rounded-xl border border-slate-200 p-3 text-left transition-colors hover:border-[#0EA5E9] hover:bg-sky-50/50"
+                className="flex items-center justify-between rounded-xl border border-slate-200 p-3 text-left transition-colors hover:border-[#7C5CFA]/50 hover:bg-[#FDF6F2]"
               >
                 <div className="flex items-center gap-3">
-                  <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-sky-50 text-[#0284C7]">
+                  <div className="flex h-9 w-9 items-center justify-center rounded-full bg-[#F5F1FF] text-[#6D28D9]">
                     <PhoneCall className="h-4 w-4" />
                   </div>
                   <div>
-                    <div className="text-sm font-semibold text-[#0B1120]">Request Free Quote</div>
+                    <div className="text-sm font-semibold text-[#0D0E11]">Request Free Quote</div>
                     <div className="text-xs text-slate-500">Get milestone timeline &amp; price</div>
                   </div>
                 </div>
@@ -83,14 +82,14 @@ export function ChatbotWidgetPlaceholder() {
               <Link
                 to="/services"
                 onClick={() => setOpen(false)}
-                className="flex items-center justify-between rounded-xl border border-slate-200 p-3 text-left transition-colors hover:border-slate-300 hover:bg-slate-50"
+                className="flex items-center justify-between rounded-xl border border-slate-200 p-3 text-left transition-colors hover:border-[#7C5CFA]/50 hover:bg-[#FDF6F2]"
               >
                 <div className="flex items-center gap-3">
-                  <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-slate-100 text-[#0B1120]">
+                  <div className="flex h-9 w-9 items-center justify-center rounded-full bg-slate-100 text-[#0D0E11]">
                     <Compass className="h-4 w-4" />
                   </div>
                   <div>
-                    <div className="text-sm font-semibold text-[#0B1120]">Explore Services</div>
+                    <div className="text-sm font-semibold text-[#0D0E11]">Explore Services</div>
                     <div className="text-xs text-slate-500">Browse all 9 software solutions</div>
                   </div>
                 </div>
@@ -106,9 +105,19 @@ export function ChatbotWidgetPlaceholder() {
         onClick={() => setOpen((prev) => !prev)}
         aria-expanded={open}
         aria-label={open ? 'Close quick help menu' : 'Open quick help menu'}
-        className="inline-flex h-11 w-11 sm:h-13 sm:w-13 items-center justify-center rounded-full bg-[#0B1120] text-white shadow-lg ring-1 ring-white/15 transition-transform hover:scale-105 hover:bg-[#1E293B] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0EA5E9]"
+        className="inline-flex h-11 items-center gap-2 rounded-full bg-[#0D0E11] px-4 text-sm font-semibold text-white shadow-xl ring-1 ring-white/10 transition-transform hover:scale-[1.03] hover:bg-[#23262E] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#7C5CFA]"
       >
-        {open ? <X className="h-5 w-5" /> : <MessageCircle className="h-5 w-5" />}
+        {open ? (
+          <>
+            <X className="h-4 w-4" />
+            <span className="hidden sm:inline">Close</span>
+          </>
+        ) : (
+          <>
+            <MessageCircle className="h-4 w-4" />
+            <span className="hidden sm:inline">Ask Studio</span>
+          </>
+        )}
       </button>
     </div>
   );
