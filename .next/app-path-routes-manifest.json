@@ -1,16 +1,16 @@
 {
   "/_not-found/page": "/_not-found",
-  "/manifest.webmanifest/route": "/manifest.webmanifest",
-  "/robots.txt/route": "/robots.txt",
   "/sitemap.xml/route": "/sitemap.xml",
+  "/robots.txt/route": "/robots.txt",
+  "/manifest.webmanifest/route": "/manifest.webmanifest",
   "/page": "/",
-  "/about/page": "/about",
-  "/contact/page": "/contact",
-  "/portal/page": "/portal",
-  "/products/page": "/products",
   "/products/[slug]/page": "/products/[slug]",
-  "/services/page": "/services",
+  "/about/page": "/about",
+  "/products/page": "/products",
   "/services/[slug]/page": "/services/[slug]",
+  "/work/page": "/work",
   "/work/[slug]/page": "/work/[slug]",
-  "/work/page": "/work"
+  "/services/page": "/services",
+  "/portal/page": "/portal",
+  "/contact/page": "/contact"
 }
